@@ -8,11 +8,15 @@ import { Component } from '@angular/core';
 })
 
   export class Employee {
-    employeeId = 101;
-    employeeName = 'Mythri Mutyapu';
-    designation = 'Software Architect';
-    experience = 18;
-    salary = 85000;
-    department = 'IT';
+    // employeeId = 101;
+    // employeeName = 'Mythri Mutyapu';
+    // designation = 'Software Architect';
+    // experience = 18;
+    // salary = 85000;
+    // department = 'IT';
+    
+    isDisabled = false;
+    website = 'https://angular.dev';
+
 }
 

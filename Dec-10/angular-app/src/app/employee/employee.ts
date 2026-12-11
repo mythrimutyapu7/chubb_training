@@ -15,8 +15,22 @@ import { Component } from '@angular/core';
     // salary = 85000;
     // department = 'IT';
     
-    isDisabled = false;
-    website = 'https://angular.dev';
+
+    // isDisabled = false;
+    // website = 'https://angular.dev';
+
+
+    
+    salary=85000;
+    increaseSalary(){
+      this.salary=this.salary+5000
+    }
+    decreaseSalary(){
+      this.salary=this.salary-5000
+    }
+    resetSalary(){
+      this.salary=85000;
+    }
 
 }
 

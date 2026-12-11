@@ -9,10 +9,27 @@
 <p>Monthly Salary: {{ salary }}</p>
 <p>Annual Salary: {{ salary * 12 }}</p> -->
 
-<button [disabled]="isDisabled">
+
+
+<!-- <button [disabled]="isDisabled">
     Edit Employee
 </button>
 
 <a [href]="website" target="_blank" rel="noopener">
     Angular Website
-</a>
+</a> -->
+
+
+<p>Current Salary: {{ salary }}</p>
+
+<button (click)="increaseSalary()">
+    Increase Salary
+</button>
+
+<button (click)="decreaseSalary()">
+    Decrease Salary
+</button>
+
+<button (click)="resetSalary()">
+    Reset Salary
+</button>

@@ -1,9 +1,19 @@
-import { Component } from '@angular/core';
+import { Component, Input, Output, EventEmitter } from '@angular/core';
 
 @Component({
-  imports: [],
   selector: 'app-employee',
-  styleUrl: './employee.css',
+  imports: [],
   templateUrl: './employee.html',
+  styleUrl: './employee.css'
 })
-export class Employee {}
+export class Employee {
+  @Input() employeeName = '';
+  @Input() salary = 0;
+  @Input() department = '';
+
+  @Output() salaryChanged = new EventEmitter<number>();
+
+  increaseSalary() {
+    this.salaryChanged.emit(this.salary + 5000);
+  }
+}

@@ -1,0 +1,50 @@
+.container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 15px;
+    font-family: Arial, sans-serif;
+}
+
+h2 {
+    margin-top: 0;
+}
+
+h3 {
+    font-size: 18px;
+    margin-top: 0;
+}
+
+.summary {
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 15px;
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+    margin: 18px 0;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #ddd;
+    margin: 25px 0;
+}
+
+.communication {
+    display: flex;
+    justify-content: space-between;
+    padding: 18px 5px;
+    font-family: monospace;
+}
+
+.communication span:first-child {
+    color: royalblue;
+}
+
+.communication span:last-child {
+    color: teal;
+}

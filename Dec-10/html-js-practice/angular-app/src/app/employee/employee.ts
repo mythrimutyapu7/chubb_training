@@ -18,8 +18,12 @@ import { FormsModule } from '@angular/forms';
     // department = 'IT';
     
 
+
+
     // isDisabled = false;
     // website = 'https://angular.dev';
+
+
 
 
     //salary buttons
@@ -36,16 +40,19 @@ import { FormsModule } from '@angular/forms';
 
 
 
-    // 2 way data binding
-    employeeId = 101;
-    employeeName = 'Mythri Mutyapu';
-    designation = 'Software Architect';
-    experience = 18;
-    salary = 85000;
-    department = 'IT';
+
+    // // 2 way data binding
+    // employeeId = 101;
+    // employeeName = 'Mythri Mutyapu';
+    // designation = 'Software Architect';
+    // experience = 18;
+    // salary = 85000;
+    // department = 'IT';
     
     
 
+
+    
 
 }
 

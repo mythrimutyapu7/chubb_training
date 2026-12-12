@@ -1,0 +1,25 @@
+table {
+    width: 750px;
+    max-width: 100%;
+    border-collapse: collapse;
+    font-family: Arial, sans-serif;
+}
+
+th, td {
+    padding: 12px 20px;
+    text-align: left;
+    border-bottom: 1px solid #eeeeee;
+}
+
+button {
+    background-color: white;
+    border: 1px solid #cccccc;
+    border-radius: 20px;
+    padding: 6px 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #eeeeee;
+}

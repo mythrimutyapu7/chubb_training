@@ -1,16 +1,6 @@
 <h2>Product Details</h2>
 
-@if (product) {
-
-    <p>Product ID: {{ product.id }}</p>
-
-    <p>Product Name: {{ product.name }}</p>
-
-    <p>Price: ₹{{ product.price.toLocaleString('en-IN') }}</p>
-
-}
-@else {
-    <p>Product not found</p>
-}
+<p>Product ID: {{ id }}</p>
+<p>Product Name: {{ name }}</p>
 
 <button routerLink="/products">Back to Products</button>

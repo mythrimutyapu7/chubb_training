@@ -17,7 +17,7 @@
                 <td>{{ product.name }}</td>
                 <td>₹{{ product.price.toLocaleString('en-IN') }}</td>
                 <td>
-                    <button [routerLink]="['/products', product.id]">
+                    <button [routerLink]="['/product-details', product.id, product.name]">
                         View Details
                     </button>
                 </td>

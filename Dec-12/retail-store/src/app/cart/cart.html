@@ -1,0 +1,39 @@
+<h2>Shopping Cart</h2>
+
+@if (cartService.getItems().length > 0) {
+
+    <table>
+        <tr>
+            <th>Product</th>
+            <th>Price</th>
+            <th>Quantity</th>
+            <th>Total</th>
+            <th>Action</th>
+        </tr>
+
+        @for (item of cartService.getItems(); track item.id) {
+            <tr>
+                <td>{{ item.name }}</td>
+                <td>₹{{ item.price }}</td>
+                <td>{{ item.quantity }}</td>
+                <td>₹{{ item.price * item.quantity }}</td>
+                <td>
+                    <button (click)="removeItem(item.id)">
+                        Remove
+                    </button>
+                </td>
+            </tr>
+        }
+    </table>
+
+    <h2>Total Amount: ₹{{ cartService.getTotal() }}</h2>
+
+    <button routerLink="/payment">Proceed to Payment</button>
+
+} @else {
+
+    <p>Your cart is empty.</p>
+
+    <button routerLink="/products">Continue Shopping</button>
+
+}

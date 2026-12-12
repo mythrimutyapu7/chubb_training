@@ -1,0 +1,60 @@
+<div class="payment">
+
+    @if (orderPlaced) {
+
+        <h1>Order Placed Successfully!</h1>
+
+        <p>Thank you for shopping with Retail Store.</p>
+
+        <button routerLink="/">Continue Shopping</button>
+
+    } @else if (cartService.getItems().length > 0) {
+
+        <h2>Payment Details</h2>
+
+        <h3>Total Amount: ₹{{ cartService.getTotal() }}</h3>
+
+        <form #paymentForm="ngForm"
+              (ngSubmit)="placeOrder()">
+
+            <label>Full Name</label>
+
+            <input type="text"
+                   name="name"
+                   [(ngModel)]="name"
+                   required>
+
+            <label>Delivery Address</label>
+
+            <textarea name="address"
+                      [(ngModel)]="address"
+                      required>
+            </textarea>
+
+            <label>Payment Method</label>
+
+            <select name="paymentMethod"
+                    [(ngModel)]="paymentMethod">
+                <option>UPI</option>
+                <option>Debit Card</option>
+                <option>Credit Card</option>
+            </select>
+
+            <p>This is a mock payment.</p>
+
+            <button type="submit"
+                    [disabled]="paymentForm.invalid">
+                Pay Now
+            </button>
+
+        </form>
+
+    } @else {
+
+        <p>Your cart is empty.</p>
+
+        <button routerLink="/products">Shop Now</button>
+
+    }
+
+</div>

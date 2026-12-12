@@ -1,0 +1,14 @@
+.details {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+    background-color: white;
+    padding: 30px;
+    margin: 20px;
+}
+
+.details img {
+    width: 300px;
+    height: 300px;
+    object-fit: contain;
+}

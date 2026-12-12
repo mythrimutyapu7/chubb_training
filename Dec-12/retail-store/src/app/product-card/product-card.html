@@ -1,0 +1,30 @@
+<div class="card">
+
+    <div class="image-box">
+        <img [src]="product.image" [alt]="product.name">
+    </div>
+
+    <p class="category">{{ product.category }}</p>
+
+    <h3>{{ product.name }}</h3>
+
+    <p class="description">{{ product.description }}</p>
+
+    <h2 class="price">
+        ₹{{ product.price.toLocaleString('en-IN') }}
+    </h2>
+
+    <div class="actions">
+
+        <button class="details-btn"
+                [routerLink]="['/product-details', product.id, product.name]">
+            View Details
+        </button>
+
+        <button (click)="addProduct()">
+            Add to Cart
+        </button>
+
+    </div>
+
+</div>

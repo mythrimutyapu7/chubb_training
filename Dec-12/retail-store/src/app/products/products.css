@@ -1,0 +1,57 @@
+.products-page {
+    max-width: 1350px;
+    margin: auto;
+    padding: 30px;
+}
+
+.breadcrumb {
+    color: #888;
+    font-size: 14px;
+}
+
+h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #777;
+    margin-bottom: 30px;
+}
+
+.filters {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.filters button {
+    background-color: white;
+    border: 1px solid #ddd;
+    color: #333;
+}
+
+.filters button.active {
+    background-color: #192b40;
+    color: white;
+    border-color: #192b40;
+}
+
+.filters button:hover {
+    background-color: #192b40;
+    color: white;
+}
+
+.filters input {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    margin-left: auto;
+}
+
+.count {
+    color: #777;
+    font-size: 14px;
+    margin-top: 25px;
+}

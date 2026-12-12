@@ -1,0 +1,27 @@
+<h2>Product Details</h2>
+
+@if (product) {
+
+    <div class="details">
+
+        <img [src]="product.image" [alt]="product.name">
+
+        <div>
+            <h2>{{ product.name }}</h2>
+
+            <p>Product ID: {{ product.id }}</p>
+            <p>Category: {{ product.category }}</p>
+            <p>{{ product.description }}</p>
+
+            <h3>₹{{ product.price.toLocaleString('en-IN') }}</h3>
+
+            <button (click)="addToCart()">Add to Cart</button>
+        </div>
+
+    </div>
+
+} @else {
+    <p>Product not found.</p>
+}
+
+<button (click)="goBack()">Back to Products</button>

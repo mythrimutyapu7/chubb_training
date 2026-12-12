@@ -1,0 +1,64 @@
+<div class="products-page">
+
+    <p class="breadcrumb">Home / Products</p>
+
+    <h1>Explore Our Products</h1>
+
+    <p class="subtitle">
+        Find everything you need at affordable prices.
+    </p>
+
+    <div class="filters">
+
+        <button
+            [class.active]="selectedCategory === 'All'"
+            (click)="selectedCategory = 'All'">
+            All Products
+        </button>
+
+        <button
+            [class.active]="selectedCategory === 'Electronics'"
+            (click)="selectedCategory = 'Electronics'">
+            Electronics
+        </button>
+
+        <button
+            [class.active]="selectedCategory === 'Fashion'"
+            (click)="selectedCategory = 'Fashion'">
+            Fashion
+        </button>
+
+        <button
+            [class.active]="selectedCategory === 'Accessories'"
+            (click)="selectedCategory = 'Accessories'">
+            Accessories
+        </button>
+
+        <input type="text"
+               placeholder="Search products..."
+               [(ngModel)]="searchText">
+
+    </div>
+
+    <p class="count">
+        Showing {{ filteredProducts.length }} products
+    </p>
+
+    <div class="product-grid">
+
+        @for (product of filteredProducts; track product.id) {
+
+            <app-product-card
+                [product]="product"
+                (add)="addToCart($event)">
+            </app-product-card>
+
+        } @empty {
+
+            <p>No products found.</p>
+
+        }
+
+    </div>
+
+</div>

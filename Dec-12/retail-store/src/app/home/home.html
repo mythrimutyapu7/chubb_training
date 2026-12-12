@@ -1,0 +1,29 @@
+<div class="banner">
+    <h1>Welcome to Retail Store</h1>
+    <p>Shop your favourite products at affordable prices.</p>
+
+    <button routerLink="/products">Shop Now</button>
+</div>
+
+<h2>Shop by Category</h2>
+
+<div class="categories">
+    @for (category of categories; track category) {
+        <div class="category"
+             routerLink="/products"
+             [queryParams]="{ category: category }">
+            {{ category }}
+        </div>
+    }
+</div>
+
+<h2>Featured Products</h2>
+
+<div class="product-grid">
+    @for (product of products; track product.id) {
+        <app-product-card
+            [product]="product"
+            (add)="addToCart($event)">
+        </app-product-card>
+    }
+</div>

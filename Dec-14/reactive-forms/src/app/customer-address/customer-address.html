@@ -1,0 +1,110 @@
+<div class="container">
+
+  <header>
+    <h2>Customer Address Management</h2>
+  </header>
+
+  <form [formGroup]="customerForm">
+
+    <label>Customer Name</label>
+
+    <input type="text"
+           formControlName="name"
+           placeholder="Enter customer name">
+
+    @if (customerForm.controls.name.invalid &&
+         customerForm.controls.name.touched) {
+      <small class="error">
+        Customer name is required.
+      </small>
+    }
+
+    <label>Mobile Number</label>
+
+    <input type="tel"
+           formControlName="mobile"
+           maxlength="10"
+           placeholder="Enter mobile number">
+
+    @if (customerForm.controls.mobile.invalid &&
+         customerForm.controls.mobile.touched) {
+      <small class="error">
+        Enter a valid 10-digit mobile number.
+      </small>
+    }
+
+    <hr>
+
+    <h3>Customer Addresses</h3>
+
+    <div formArrayName="addresses">
+
+      @for (address of addresses.controls; track address) {
+
+        <div class="address-card">
+
+          <div class="address-header">
+
+            <h4>Address {{ $index + 1 }}</h4>
+
+            <button type="button"
+                    class="remove-btn"
+                    (click)="removeAddress($index)">
+              Remove
+            </button>
+
+          </div>
+
+          <textarea
+            [formControlName]="$index"
+            placeholder="Enter address"
+            rows="3">
+          </textarea>
+
+          @if (address.invalid && address.touched) {
+            <small class="error">
+              Address is required.
+            </small>
+          }
+
+        </div>
+
+      } @empty {
+        <div class="empty">
+          No addresses added.
+        </div>
+      }
+
+    </div>
+
+    <div class="actions">
+
+      <button type="button"
+              class="add-btn"
+              [disabled]="addresses.length >= maxAddresses"
+              (click)="addAddress()">
+        + Add Address
+      </button>
+
+      <button type="button"
+              class="clear-btn"
+              [disabled]="addresses.length === 0"
+              (click)="clearAll()">
+        Clear All
+      </button>
+
+    </div>
+
+    <p class="total">
+      Total Addresses: {{ addresses.length }} / {{ maxAddresses }}
+    </p>
+
+    @if (addresses.length === maxAddresses) {
+      <p class="warning">
+        Maximum of 5 addresses reached.
+      </p>
+    }
+
+  </form>
+
+</div>

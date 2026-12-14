@@ -1,9 +1,9 @@
 import { Component } from '@angular/core';
-import { EmployeeSkills } from './employee-skills/employee-skills';
+import { CustomerAddress } from './customer-address/customer-address';
 
 @Component({
   selector: 'app-root',
-  imports: [EmployeeSkills],
+  imports: [CustomerAddress],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })

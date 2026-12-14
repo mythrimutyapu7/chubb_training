@@ -1,9 +1,9 @@
 import { Component } from '@angular/core';
-import { ReactiveEmployee } from './reactive-employee/reactive-employee';
+import { EmployeeSkills } from './employee-skills/employee-skills';
 
 @Component({
   selector: 'app-root',
-  imports: [ReactiveEmployee],
+  imports: [EmployeeSkills],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })

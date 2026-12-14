@@ -1,0 +1,143 @@
+<div class="container">
+
+  <header>
+    <h2>Employee Work Experience</h2>
+  </header>
+
+  <form [formGroup]="employeeForm"
+        (ngSubmit)="submitForm()">
+
+    <label>Employee Name</label>
+
+    <input type="text"
+           formControlName="name"
+           placeholder="Enter employee name">
+
+    @if (employeeForm.controls.name.invalid &&
+         employeeForm.controls.name.touched) {
+      <small class="error">
+        Employee name is required.
+      </small>
+    }
+
+    <label>Email</label>
+
+    <input type="email"
+           formControlName="email"
+           placeholder="Enter email address">
+
+    @if (employeeForm.controls.email.invalid &&
+         employeeForm.controls.email.touched) {
+      <small class="error">
+        Enter a valid email address.
+      </small>
+    }
+
+    <div formArrayName="experiences">
+
+      @for (experience of experiences.controls;
+            track experience) {
+
+        <div class="experience-card"
+             [formGroupName]="$index">
+
+          <div class="experience-header">
+
+            <h3>Experience {{ $index + 1 }}</h3>
+
+            <button type="button"
+                    class="remove-btn"
+                    (click)="removeExperience($index)">
+              Remove
+            </button>
+
+          </div>
+
+          <label>Company Name</label>
+
+          <input type="text"
+                 formControlName="company"
+                 placeholder="Enter company name">
+
+          <label>Designation</label>
+
+          <input type="text"
+                 formControlName="designation"
+                 placeholder="Enter designation">
+
+          <div class="row">
+
+            <div class="field">
+
+              <label>Years of Experience</label>
+
+              <input type="number"
+                     formControlName="years"
+                     min="0"
+                     step="any"
+                     placeholder="Enter years">
+
+            </div>
+
+            <div class="field">
+
+              <label>Previous Salary</label>
+
+              <input type="number"
+                     formControlName="salary"
+                     min="0"
+                     placeholder="Enter salary">
+
+            </div>
+
+          </div>
+
+          @if (experience.invalid && experience.touched) {
+            <small class="error">
+              Complete all experience fields with valid values.
+            </small>
+          }
+
+        </div>
+
+      } @empty {
+
+        <div class="empty">
+          No work experience added.
+        </div>
+
+      }
+
+    </div>
+
+    <button type="button"
+            class="add-btn"
+            (click)="addExperience()">
+      + Add Experience
+    </button>
+
+    <hr>
+
+    <div class="summary">
+
+      <div class="summary-row">
+        <span>Total Companies</span>
+        <strong>{{ totalCompanies }}</strong>
+      </div>
+
+      <div class="summary-row">
+        <span>Total Experience</span>
+        <strong>{{ totalExperience }} Years</strong>
+      </div>
+
+    </div>
+
+    <button type="submit"
+            class="submit-btn"
+            [disabled]="employeeForm.invalid">
+      Submit
+    </button>
+
+  </form>
+
+</div>

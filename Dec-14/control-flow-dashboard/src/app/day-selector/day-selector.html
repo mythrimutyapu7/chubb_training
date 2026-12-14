@@ -1,0 +1,47 @@
+<div class="card">
+  <h2>Day of the Week</h2>
+  <p>Select a number to display the corresponding day</p>
+
+  <div class="buttons">
+    @for (number of days; track number) {
+      <button
+        [class.active]="day === number"
+        (click)="selectDay(number)">
+        {{ number }}
+      </button>
+    }
+  </div>
+
+  <div class="day-display">
+    <p>Selected Day</p>
+
+    @switch (day) {
+      @case (1) {
+        <h1>Monday</h1>
+      }
+      @case (2) {
+        <h1>Tuesday</h1>
+      }
+      @case (3) {
+        <h1>Wednesday</h1>
+      }
+      @case (4) {
+        <h1>Thursday</h1>
+      }
+      @case (5) {
+        <h1>Friday</h1>
+      }
+      @case (6) {
+        <h1>Saturday</h1>
+      }
+      @case (7) {
+        <h1>Sunday</h1>
+      }
+      @default {
+        <h1>Invalid Day</h1>
+      }
+    }
+
+    <span>Day {{ day }} of the week</span>
+  </div>
+</div>

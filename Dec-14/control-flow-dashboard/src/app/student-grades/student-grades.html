@@ -1,0 +1,38 @@
+<div class="card">
+  <h2>Student Grades</h2>
+  <p>Student performance and grade details</p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>S.No</th>
+        <th>Student Name</th>
+        <th>Marks</th>
+        <th>Grade</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      @for (student of students; track student.name) {
+        <tr>
+          <td>{{ $index + 1 }}</td>
+          <td>{{ student.name }}</td>
+          <td>{{ student.marks }}</td>
+          <td>
+            @if (student.marks >= 90) {
+              <span class="grade excellent">A+</span>
+            } @else if (student.marks >= 75) {
+              <span class="grade good">A</span>
+            } @else if (student.marks >= 60) {
+              <span class="grade average">B</span>
+            } @else if (student.marks >= 35) {
+              <span class="grade pass">C</span>
+            } @else {
+              <span class="grade fail">Fail</span>
+            }
+          </td>
+        </tr>
+      }
+    </tbody>
+  </table>
+</div>

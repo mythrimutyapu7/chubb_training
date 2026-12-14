@@ -1,0 +1,44 @@
+<div class="card">
+  <h2>Product Stock Status</h2>
+  <p>Manage product availability and purchases</p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Product</th>
+        <th>Stock</th>
+        <th>Status</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      @for (product of products; track product.id) {
+        <tr>
+          <td>{{ product.id }}</td>
+          <td>{{ product.name }}</td>
+          <td>{{ product.stock }}</td>
+
+          <td>
+            @if (product.stock > 5) {
+              <span class="status in-stock">In Stock</span>
+            } @else if (product.stock > 0) {
+              <span class="status low-stock">Low Stock</span>
+            } @else {
+              <span class="status out-of-stock">Out of Stock</span>
+            }
+          </td>
+
+          <td>
+            <button
+              [disabled]="product.stock === 0"
+              (click)="purchaseProduct(product.id)">
+              Purchase
+            </button>
+          </td>
+        </tr>
+      }
+    </tbody>
+  </table>
+</div>

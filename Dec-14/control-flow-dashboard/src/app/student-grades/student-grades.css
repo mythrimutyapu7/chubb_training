@@ -1,0 +1,75 @@
+.card {
+  background: white;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  height: 100%;
+}
+
+h2 {
+  margin: 0;
+  color: #172554;
+  font-size: 22px;
+}
+
+p {
+  color: #64748b;
+  font-size: 14px;
+  margin-bottom: 24px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  background: #f1f5f9;
+  color: #475569;
+  text-align: left;
+  font-size: 14px;
+}
+
+th, td {
+  padding: 14px 12px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+tbody tr:hover {
+  background: #f8fafc;
+}
+
+.grade {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  min-width: 42px;
+  text-align: center;
+}
+
+.excellent {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.good {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.average {
+  background: #ede9fe;
+  color: #7c3aed;
+}
+
+.pass {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.fail {
+  background: #fee2e2;
+  color: #dc2626;
+}

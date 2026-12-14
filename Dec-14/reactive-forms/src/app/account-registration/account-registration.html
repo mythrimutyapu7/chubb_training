@@ -25,6 +25,34 @@
         Username is required.
       </p>
     }
+    <label>Mobile Number</label>
+
+<input type="tel"
+       formControlName="mobile"
+       placeholder="Enter mobile number">
+
+@if (registrationForm.controls.mobile.touched ||
+     registrationForm.controls.mobile.dirty) {
+
+  @if (registrationForm.controls.mobile.hasError('mobileRequired')) {
+    <p class="error">
+      Mobile number is required.
+    </p>
+  }
+
+  @if (registrationForm.controls.mobile.hasError('invalidMobile')) {
+    <p class="error">
+      Mobile number must contain exactly 10 digits.
+    </p>
+  }
+
+  @if (registrationForm.controls.mobile.hasError('startsWithZero')) {
+    <p class="error">
+      Mobile number cannot start with zero.
+    </p>
+  }
+
+}
 
     <label>Sample Password</label>
 

@@ -37,6 +37,27 @@ function passwordMatchValidator(
   return null;
 }
 
+function mobileNumberValidator(
+  control: AbstractControl
+): ValidationErrors | null {
+
+  const mobile = control.value;
+
+  if (!mobile) {
+    return { mobileRequired: true };
+  }
+
+  if (!/^[0-9]{10}$/.test(mobile)) {
+    return { invalidMobile: true };
+  }
+
+  if (mobile.startsWith('0')) {
+    return { startsWithZero: true };
+  }
+
+  return null;
+}
+
 @Component({
   selector: 'app-account-registration',
   imports: [ReactiveFormsModule],
@@ -47,22 +68,26 @@ export class AccountRegistration {
 
   registrationForm = new FormGroup({
 
-    username: new FormControl('', [
-      Validators.required,
-      noSpacesValidator
-    ]),
+  username: new FormControl('', [
+    Validators.required,
+    noSpacesValidator
+  ]),
 
-    password: new FormControl('', [
-      Validators.required
-    ]),
+  mobile: new FormControl('', [
+    mobileNumberValidator
+  ]),
 
-    confirmPassword: new FormControl('', [
-      Validators.required
-    ])
+  password: new FormControl('', [
+    Validators.required
+  ]),
 
-  }, {
-    validators: passwordMatchValidator
-  });
+  confirmPassword: new FormControl('', [
+    Validators.required
+  ])
+
+}, {
+  validators: passwordMatchValidator
+});
 
   register() {
     if (this.registrationForm.valid) {

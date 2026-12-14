@@ -1,0 +1,93 @@
+<div class="container">
+
+  <header>
+    <h2>Account Registration</h2>
+  </header>
+
+  <form [formGroup]="registrationForm"
+        (ngSubmit)="register()">
+
+    <label>Username</label>
+
+    <input type="text"
+           formControlName="username"
+           placeholder="Enter username">
+
+    @if (registrationForm.controls.username.hasError('noSpaces')) {
+      <p class="error">
+        Username cannot contain spaces.
+      </p>
+    }
+
+    @if (registrationForm.controls.username.hasError('required')
+         && registrationForm.controls.username.touched) {
+      <p class="error">
+        Username is required.
+      </p>
+    }
+
+    <label>Sample Password</label>
+
+    <input type="text"
+           formControlName="password"
+           placeholder="Enter sample password">
+
+    @if (registrationForm.controls.password.hasError('required')
+         && registrationForm.controls.password.touched) {
+      <p class="error">
+        Password is required.
+      </p>
+    }
+
+    <label>Confirm Sample Password</label>
+
+    <input type="text"
+           formControlName="confirmPassword"
+           placeholder="Confirm sample password">
+
+    @if (registrationForm.controls.confirmPassword.hasError('required')
+         && registrationForm.controls.confirmPassword.touched) {
+      <p class="error">
+        Confirm password is required.
+      </p>
+    }
+
+    @if (registrationForm.hasError('passwordMismatch')
+         && registrationForm.controls.confirmPassword.dirty) {
+      <p class="error">
+        ⊗ Passwords do not match.
+      </p>
+    }
+
+    @if (registrationForm.controls.confirmPassword.valid
+         && registrationForm.controls.password.valid
+         && !registrationForm.hasError('passwordMismatch')) {
+      <p class="success">
+        ✓ Passwords match.
+      </p>
+    }
+
+    <button type="submit"
+            [disabled]="registrationForm.invalid">
+      Register
+    </button>
+
+    <hr>
+
+    <div class="status">
+
+      <span>Form Status</span>
+
+      <strong
+        [class.valid]="registrationForm.valid"
+        [class.invalid]="registrationForm.invalid">
+
+        {{ registrationForm.status }}
+
+      </strong>
+
+    </div>
+
+  </form>
+
+</div>

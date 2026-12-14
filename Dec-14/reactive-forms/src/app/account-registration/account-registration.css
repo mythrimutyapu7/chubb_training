@@ -1,0 +1,112 @@
+:host {
+  display: block;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  max-width: 850px;
+  margin: 30px auto;
+  background: #f6f8fa;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+header {
+  background: #263780;
+  color: white;
+  padding: 22px 25px;
+}
+
+header h2 {
+  margin: 0;
+  font-size: 24px;
+}
+
+form {
+  padding: 25px;
+}
+
+label {
+  display: block;
+  color: #475569;
+  font-size: 16px;
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+
+input {
+  width: 100%;
+  padding: 14px 18px;
+  border: 1px solid #cbd5e1;
+  border-radius: 30px;
+  background: transparent;
+  font-size: 16px;
+  box-sizing: border-box;
+  margin-bottom: 20px;
+  transition: 0.2s;
+}
+
+input:focus {
+  outline: none;
+  border-color: #263780;
+  box-shadow: 0 0 0 3px #26378015;
+}
+
+.error {
+  color: #dc2626;
+  font-size: 14px;
+  margin: -8px 0 20px;
+}
+
+.success {
+  color: #16a34a;
+  font-size: 14px;
+  margin: -8px 0 20px;
+}
+
+button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 30px;
+  background: #263780;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover:not(:disabled) {
+  background: #1e2b65;
+}
+
+button:disabled {
+  background: #e5e7eb;
+  color: #9ca3af;
+  cursor: not-allowed;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #e2e8f0;
+  margin: 25px 0;
+}
+
+.status {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 18px;
+  color: #1e293b;
+}
+
+.valid {
+  color: #16a34a;
+}
+
+.invalid {
+  color: #dc2626;
+}

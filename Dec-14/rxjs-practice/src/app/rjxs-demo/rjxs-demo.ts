@@ -175,7 +175,42 @@
 
 // }
 
-import { Component } from '@angular/core';
+// import { Component } from '@angular/core';
+// import { timer, Subscription } from 'rxjs';
+
+// @Component({
+//   selector: 'app-rxjs-demo',
+//   imports: [],
+//   templateUrl: './rjxs-demo.html',
+//   styleUrl: './rjxs-demo.css'
+// })
+// export class RxjsDemo {
+
+//   subscription?: Subscription;
+
+//   startObservable() {
+
+//     this.stopObservable();
+
+//     console.log('Started');
+
+//     this.subscription = timer(5000).subscribe({
+
+//       next: value => console.log('Timer fired:', value),
+
+//       complete: () => console.log('Completed')
+
+//     });
+
+//   }
+
+//   stopObservable() {
+//     this.subscription?.unsubscribe();
+//   }
+
+// }
+
+import { Component, OnDestroy } from '@angular/core';
 import { timer, Subscription } from 'rxjs';
 
 @Component({
@@ -184,7 +219,7 @@ import { timer, Subscription } from 'rxjs';
   templateUrl: './rjxs-demo.html',
   styleUrl: './rjxs-demo.css'
 })
-export class RxjsDemo {
+export class RxjsDemo implements OnDestroy {
 
   subscription?: Subscription;
 
@@ -194,9 +229,11 @@ export class RxjsDemo {
 
     console.log('Started');
 
-    this.subscription = timer(5000).subscribe({
+    this.subscription = timer(3000, 1000).subscribe({
 
       next: value => console.log('Timer fired:', value),
+
+      error: err => console.log('Error:', err),
 
       complete: () => console.log('Completed')
 
@@ -206,6 +243,10 @@ export class RxjsDemo {
 
   stopObservable() {
     this.subscription?.unsubscribe();
+  }
+
+  ngOnDestroy() {
+    this.stopObservable();
   }
 
 }

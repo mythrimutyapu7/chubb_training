@@ -1,0 +1,141 @@
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 25px;
+    border: 1px solid #e0e0e0;
+    border-radius: 18px;
+    background: white;
+    font-family: Arial, sans-serif;
+    color: #171717;
+}
+
+.container > h2 {
+    margin-top: 0;
+    font-size: 26px;
+}
+
+.cart {
+    background: #fafafa;
+    text-align: center;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.cart p {
+    color: #777;
+    font-size: 18px;
+}
+
+.cart h1 {
+    font-size: 65px;
+    margin: 15px 0;
+}
+
+button {
+    padding: 10px 22px;
+    border: 1px solid #d4d4d4;
+    border-radius: 25px;
+    background: white;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #eeeeee;
+}
+
+button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.add {
+    background: #111111;
+    color: white;
+    border-color: #111111;
+    margin-left: 8px;
+}
+
+.add:hover {
+    background: #333333;
+}
+
+.subscribers {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.subscriber {
+    border: 1px solid #dddddd;
+    border-radius: 10px;
+    padding: 18px;
+}
+
+.subscriber h3 {
+    margin-top: 0;
+}
+
+.subscriber p {
+    color: #777777;
+}
+
+.subscriber p.active {
+    color: #16a34a;
+    font-weight: bold;
+}
+
+.subscriber h2 {
+    font-size: 32px;
+    margin: 20px 0;
+}
+
+.subscriber button {
+    width: 100%;
+}
+
+.console {
+    background: #171717;
+    color: #bcbcbc;
+    padding: 18px;
+    border-radius: 10px;
+    min-height: 130px;
+    max-height: 200px;
+    overflow-y: auto;
+    margin-bottom: 15px;
+}
+
+.console p {
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.console span {
+    color: #999999;
+}
+
+.log {
+    color: #86efac;
+    font-family: monospace;
+    font-size: 14px;
+    margin: 6px 0;
+}
+
+.reset {
+    width: 100%;
+}
+
+@media (max-width: 600px) {
+    .subscribers {
+        grid-template-columns: 1fr;
+    }
+
+    .container {
+        margin: 15px;
+        padding: 15px;
+    }
+}

@@ -1,20 +1,11 @@
-import { Component, signal } from '@angular/core';
-import { Products } from './products/products';
-import { Cart } from './cart/cart';
+import { Component } from '@angular/core';
+import { CricketScore } from './cricket-score/cricket-score';
 
 @Component({
   selector: 'app-root',
-  imports: [Products, Cart],
+  imports: [CricketScore],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
 export class App {
-
-  showCart = signal(true);
-
-  toggleCart() {
-    this.showCart.update(value => !value);
-    // if value is true, it will become false and vice versa
-  }
-
 }

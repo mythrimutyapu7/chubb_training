@@ -1,0 +1,88 @@
+.container {
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 20px;
+    border: 1px solid #dddddd;
+    border-radius: 18px;
+    font-family: Arial, sans-serif;
+    background: white;
+}
+
+.scoreboard {
+    background: #193e2c;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    border-radius: 14px;
+}
+
+.scoreboard h2 {
+    margin-top: 0;
+}
+
+.scoreboard h1 {
+    font-size: 65px;
+    margin: 25px 0 10px;
+}
+
+.scoreboard p {
+    color: #c4d5ca;
+    font-size: 18px;
+}
+
+button {
+    padding: 10px 20px;
+    border: 1px solid #dddddd;
+    border-radius: 25px;
+    background: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.scoreboard button {
+    background: transparent;
+    color: white;
+    border: 1px solid #527461;
+    margin: 5px;
+}
+
+.scoreboard button:hover {
+    background: #315b43;
+}
+
+.reset {
+    margin-top: 15px !important;
+}
+
+.subscribers {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.subscriber {
+    text-align: center;
+    padding: 20px;
+    border: 1px solid #dddddd;
+    border-radius: 10px;
+}
+
+.subscriber h3 {
+    margin-top: 0;
+}
+
+.subscriber h1 {
+    font-size: 35px;
+}
+
+.subscriber button:hover {
+    background: #eeeeee;
+}
+
+@media (max-width: 600px) {
+    .subscribers {
+        grid-template-columns: 1fr;
+    }
+}

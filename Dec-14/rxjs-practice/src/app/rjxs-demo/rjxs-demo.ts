@@ -1,131 +1,176 @@
+// // import { Component } from '@angular/core';
+// // import { Observable } from 'rxjs';
+
+// // @Component({
+// //   selector: 'app-rjxs-demo',
+// //   imports: [],
+// //   templateUrl: './rjxs-demo.html',
+// //   styleUrl: './rjxs-demo.css'
+// // })
+// // export class RjxsDemo {
+
+// //   // startObservable() {
+
+// //   //   console.log('Step 1: Creating Observable');
+
+// //   //   let observable = new Observable<number>(subscriber => {
+
+// //   //     console.log('Step 3: Observable started');
+
+// //   //     subscriber.next(10);
+// //   //     subscriber.next(20);
+// //   //         //Error 
+// //   //         //subscriber.error('Something went wrong');
+
+      
+// //   //     subscriber.next(30);
+// //   //     subscriber.next(40);
+// //   //     subscriber.complete();
+
+     
+
+// //   //   });
+
+// //   //   console.log('Step 2: Subscribing');
+
+// //   //   //Lazy execution 
+// //   //   observable.subscribe(value => {
+// //   //     console.log('Received:', value);
+// //   //   });
+
+// //   //   console.log('Step 4: Finished');
+
+// //   // }
+
+// //   startObservable() {
+
+// //   let observable = new Observable<number>(subscriber => {
+
+// //     subscriber.next(1500);
+// //     subscriber.next(1550);
+// //     subscriber.next(1480);
+
+// //     subscriber.error('Connection to server lost');
+
+// //   });
+
+// //   observable.subscribe({
+
+// //     next: price => {
+// //       console.log('Current stock price:', price);
+// //     },
+
+// //     error: err => {
+// //       console.log('Connection failed:', err);
+// //     },
+
+// //     complete: () => {
+// //       console.log('Market closed');
+// //     }
+
+// //   });
+// // }
+
+// // }
+
+
+
+
 // import { Component } from '@angular/core';
-// import { Observable } from 'rxjs';
+// import { Observable, Subscription } from 'rxjs';
 
 // @Component({
-//   selector: 'app-rjxs-demo',
+//   selector: 'app-rxjs-demo',
 //   imports: [],
 //   templateUrl: './rjxs-demo.html',
 //   styleUrl: './rjxs-demo.css'
 // })
-// export class RjxsDemo {
+// export class RxjsDemo {
 
-//   // startObservable() {
-
-//   //   console.log('Step 1: Creating Observable');
-
-//   //   let observable = new Observable<number>(subscriber => {
-
-//   //     console.log('Step 3: Observable started');
-
-//   //     subscriber.next(10);
-//   //     subscriber.next(20);
-//   //         //Error 
-//   //         //subscriber.error('Something went wrong');
-
-      
-//   //     subscriber.next(30);
-//   //     subscriber.next(40);
-//   //     subscriber.complete();
-
-     
-
-//   //   });
-
-//   //   console.log('Step 2: Subscribing');
-
-//   //   //Lazy execution 
-//   //   observable.subscribe(value => {
-//   //     console.log('Received:', value);
-//   //   });
-
-//   //   console.log('Step 4: Finished');
-
-//   // }
+//   subscription?: Subscription;
 
 //   startObservable() {
 
-//   let observable = new Observable<number>(subscriber => {
+//     this.stopObservable();
 
-//     subscriber.next(1500);
-//     subscriber.next(1550);
-//     subscriber.next(1480);
+//     let observable = new Observable<number>(subscriber => {
 
-//     subscriber.error('Connection to server lost');
+//       let timer = setInterval(() => {
 
-//   });
+//         let temperature = Math.floor(Math.random() * 15) + 20;
 
-//   observable.subscribe({
+//         subscriber.next(temperature);
 
-//     next: price => {
-//       console.log('Current stock price:', price);
-//     },
+//       }, 1000);
 
-//     error: err => {
-//       console.log('Connection failed:', err);
-//     },
+//       return () => {
+//         clearInterval(timer);
+//       };
 
-//     complete: () => {
-//       console.log('Market closed');
-//     }
+//     });
 
-//   });
+//     this.subscription = observable.subscribe({
+//       next: temperature => {
+//         console.log('Current temperature:', temperature);
+//       },
+//       error: err => {
+//         console.log('Error:', err);
+//       },
+//       complete: () => {
+//         console.log('Completed');
+//       }
+//     });
+
+//   }
+
+//   stopObservable() {
+//     this.subscription?.unsubscribe();
+//     console.log('Temperature monitoring stopped');
+//   }
+
 // }
 
-// }
-
-
-
-
-import { Component } from '@angular/core';
-import { Observable, Subscription } from 'rxjs';
+import { Component, signal, OnDestroy } from '@angular/core';
+import { of, from, Subscription } from 'rxjs';
 
 @Component({
   selector: 'app-rxjs-demo',
   imports: [],
-  templateUrl: './rjxs-demo.html',
-  styleUrl: './rjxs-demo.css'
+  templateUrl: './rxjs-demo.html',
+  styleUrl: './rxjs-demo.css'
 })
-export class RxjsDemo {
+export class RxjsDemo implements OnDestroy {
+
+  counter = signal(0);
 
   subscription?: Subscription;
 
   startObservable() {
 
-    this.stopObservable();
+  let employees = ['Rahul', 'Priya', 'David', 'Sneha'];
 
-    let observable = new Observable<number>(subscriber => {
+  let observable = from(employees);
 
-      let timer = setInterval(() => {
+  observable.subscribe({
 
-        let temperature = Math.floor(Math.random() * 15) + 20;
+    next: value => console.log(value),
 
-        subscriber.next(temperature);
+    complete: () => console.log('Completed')
 
-      }, 1000);
+  });
 
-      return () => {
-        clearInterval(timer);
-      };
+}
 
-    });
+  stopObservable() {
 
-    this.subscription = observable.subscribe({
-      next: temperature => {
-        console.log('Current temperature:', temperature);
-      },
-      error: err => {
-        console.log('Error:', err);
-      },
-      complete: () => {
-        console.log('Completed');
-      }
-    });
+    this.subscription?.unsubscribe();
 
   }
 
-  stopObservable() {
-    this.subscription?.unsubscribe();
-    console.log('Temperature monitoring stopped');
+  ngOnDestroy() {
+
+    this.stopObservable();
+
   }
 
 }

@@ -130,47 +130,82 @@
 
 // }
 
-import { Component, signal, OnDestroy } from '@angular/core';
-import { of, from, Subscription } from 'rxjs';
+// import { Component, signal, OnDestroy } from '@angular/core';
+// import { of, from, Subscription } from 'rxjs';
+
+// @Component({
+//   selector: 'app-rxjs-demo',
+//   imports: [],
+//   templateUrl: './rxjs-demo.html',
+//   styleUrl: './rxjs-demo.css'
+// })
+// export class RxjsDemo implements OnDestroy {
+
+//   counter = signal(0);
+
+//   subscription?: Subscription;
+
+//   startObservable() {
+
+//   let employees = ['Rahul', 'Priya', 'David', 'Sneha'];
+
+//   let observable = from(employees);
+
+//   observable.subscribe({
+
+//     next: value => console.log(value),
+
+//     complete: () => console.log('Completed')
+
+//   });
+
+// }
+
+//   stopObservable() {
+
+//     this.subscription?.unsubscribe();
+
+//   }
+
+//   ngOnDestroy() {
+
+//     this.stopObservable();
+
+//   }
+
+// }
+
+import { Component } from '@angular/core';
+import { timer, Subscription } from 'rxjs';
 
 @Component({
   selector: 'app-rxjs-demo',
   imports: [],
-  templateUrl: './rxjs-demo.html',
-  styleUrl: './rxjs-demo.css'
+  templateUrl: './rjxs-demo.html',
+  styleUrl: './rjxs-demo.css'
 })
-export class RxjsDemo implements OnDestroy {
-
-  counter = signal(0);
+export class RxjsDemo {
 
   subscription?: Subscription;
 
   startObservable() {
 
-  let employees = ['Rahul', 'Priya', 'David', 'Sneha'];
+    this.stopObservable();
 
-  let observable = from(employees);
+    console.log('Started');
 
-  observable.subscribe({
+    this.subscription = timer(5000).subscribe({
 
-    next: value => console.log(value),
+      next: value => console.log('Timer fired:', value),
 
-    complete: () => console.log('Completed')
+      complete: () => console.log('Completed')
 
-  });
-
-}
-
-  stopObservable() {
-
-    this.subscription?.unsubscribe();
+    });
 
   }
 
-  ngOnDestroy() {
-
-    this.stopObservable();
-
+  stopObservable() {
+    this.subscription?.unsubscribe();
   }
 
 }

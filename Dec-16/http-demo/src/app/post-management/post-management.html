@@ -1,0 +1,110 @@
+<div class="container">
+
+  <h1>Post Management System</h1>
+  <p class="subtitle">
+    Manage posts using Angular and REST API
+  </p>
+
+  <div class="form-card">
+
+    <label>Post ID</label>
+    <input
+      type="number"
+      [(ngModel)]="postId"
+      placeholder="Enter post ID"
+    />
+
+    <label>Title</label>
+    <input
+      type="text"
+      [(ngModel)]="title"
+      placeholder="Enter post title"
+    />
+
+    <label>Body</label>
+    <textarea
+      [(ngModel)]="body"
+      placeholder="Enter post content"
+      rows="4"
+    ></textarea>
+
+    <div class="buttons">
+
+      <button class="primary" (click)="getAllPosts()"
+        [disabled]="loading()">
+        Get All Posts
+      </button>
+
+      <button class="search" (click)="getPostById()"
+        [disabled]="loading()">
+        Get Post by ID
+      </button>
+
+      <button class="create" (click)="createPost()"
+        [disabled]="loading()">
+        Create Post
+      </button>
+
+      <button class="update" (click)="updatePost()"
+        [disabled]="loading()">
+        Update Post
+      </button>
+
+      <button class="delete" (click)="deletePost()"
+        [disabled]="loading()">
+        Delete Post
+      </button>
+
+      <button class="clear" (click)="clearForm()"
+        [disabled]="loading()">
+        Clear
+      </button>
+
+    </div>
+
+  </div>
+
+  @if (loading()) {
+    <p class="loading">Loading... Please wait.</p>
+  }
+
+  @if (message()) {
+    <p class="success-message">{{ message() }}</p>
+  }
+
+  @if (error()) {
+    <p class="error-message">{{ error() }}</p>
+  }
+
+  @if (selectedPost(); as post) {
+
+    <div class="selected-post">
+      <h2>Post Details</h2>
+      <p><strong>ID:</strong> {{ post.id }}</p>
+      <h3>{{ post.title }}</h3>
+      <p>{{ post.body }}</p>
+    </div>
+
+  }
+
+  @if (posts().length > 0) {
+
+    <h2>All Posts ({{ posts().length }})</h2>
+
+    <div class="posts-grid">
+
+      @for (post of posts(); track post.id) {
+
+        <div class="post-card">
+          <span class="post-id">Post #{{ post.id }}</span>
+          <h3>{{ post.title }}</h3>
+          <p>{{ post.body }}</p>
+        </div>
+
+      }
+
+    </div>
+
+  }
+
+</div>

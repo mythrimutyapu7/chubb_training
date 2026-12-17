@@ -1,0 +1,59 @@
+/* You can add global styles to this file, and also import other style files */
+body {
+  margin: 0;
+  padding: 25px;
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f9;
+  color: #333;
+}
+
+h1 {
+  color: #17365d;
+  text-align: center;
+}
+
+nav {
+  background-color: #17365d;
+  padding: 18px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+nav a.active {
+  color: #ffcf70;
+  font-weight: bold;
+}
+
+h2 {
+  color: #17365d;
+  margin-top: 30px;
+}
+
+.policy-card {
+  background-color: white;
+  padding: 20px;
+  margin: 15px 0;
+  border-radius: 8px;
+  border-left: 5px solid #17365d;
+  box-shadow: 0 2px 8px #00000015;
+}
+
+button {
+  background-color: #17365d;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #28598c;
+}

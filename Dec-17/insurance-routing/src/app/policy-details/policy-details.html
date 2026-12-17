@@ -1,0 +1,17 @@
+<h2>Policy Details</h2>
+
+@if (policy) {
+
+  <h3>{{ policy.name }}</h3>
+
+  <p>Policy ID: {{ policy.id }}</p>
+
+  <p>Annual Premium: ₹{{ policy.premium }}</p>
+
+} @else {
+
+  <p>Policy not found.</p>
+
+}
+
+<button (click)="goBack()">Back to Policies</button>

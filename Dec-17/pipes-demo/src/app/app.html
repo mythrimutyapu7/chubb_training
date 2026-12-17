@@ -1,0 +1,42 @@
+<h1>Angular Custom Pipes</h1>
+
+<section>
+  <h2>Employee Grade Pipe</h2>
+
+  <p>95 Marks: {{ 95 | grade }}</p>
+  <p>85 Marks: {{ 85 | grade }}</p>
+  <p>65 Marks: {{ 65 | grade }}</p>
+  <p>45 Marks: {{ 45 | grade }}</p>
+  <p>25 Marks: {{ 25 | grade }}</p>
+  <p>110 Marks: {{ 110 | grade }}</p>
+</section>
+
+<section>
+  <h2>File Size Conversion Pipe</h2>
+
+  <p>500 Bytes: {{ 500 | fileSize }}</p>
+  <p>1024 Bytes: {{ 1024 | fileSize }}</p>
+  <p>2048 Bytes: {{ 2048 | fileSize }}</p>
+  <p>1048576 Bytes: {{ 1048576 | fileSize }}</p>
+  <p>1073741824 Bytes: {{ 1073741824 | fileSize }}</p>
+</section>
+
+<section>
+  <h2>Discount Pipe</h2>
+
+  <p>₹1000 (Default 10%):
+    {{ 1000 | discount | currency:'INR' }}
+  </p>
+
+  <p>₹5000 (20%):
+    {{ 5000 | discount:20 | currency:'INR' }}
+  </p>
+
+  <p>₹2000 (15%):
+    {{ 2000 | discount:15 | currency:'INR' }}
+  </p>
+
+  <p>₹8000 (25%):
+    {{ 8000 | discount:25 | currency:'INR' }}
+  </p>
+</section>

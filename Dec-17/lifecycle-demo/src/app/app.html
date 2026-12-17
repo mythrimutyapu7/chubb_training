@@ -24,8 +24,8 @@
 
 
 
-<h1>Custom Directive Demonstration</h1>
-
+<!-- <h1>Custom Directive Demonstration</h1> -->
+<!-- 
 <p appHighlight>
     Highlight this paragraph
 </p>
@@ -44,4 +44,28 @@
 
 <p>
     Normal paragraph without directive
-</p>
+</p> -->
+
+
+
+<h2>Angular Pipes Demonstration</h2>
+
+<p>Original Name: {{ name }}</p>
+
+<p>Uppercase: {{ name | uppercase }}</p>
+
+<p>Lowercase: {{ name | lowercase }}</p>
+
+<p>Titlecase: {{ name | titlecase }}</p>
+
+<p>Salary: {{ salary | currency:'INR' }}</p>
+
+<p>Joining Date: {{ joiningDate | date:'dd-MMM-yyyy' }}</p>
+
+<p>Performance: {{ performance | percent }}</p>
+
+<p>Rating: {{ rating | number:'1.2-2' }}</p>
+
+<p>Short Name: {{ name | slice:0:5 }}</p>
+
+<pre>{{ employee | json }}</pre>

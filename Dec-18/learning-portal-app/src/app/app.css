@@ -1,0 +1,16 @@
+:host {
+  display: block;
+  padding: 20px;
+}
+
+nav {
+  margin-bottom: 20px;
+}
+
+.active {
+  font-weight: bold;
+}
+
+hr {
+  margin: 20px 0;
+}

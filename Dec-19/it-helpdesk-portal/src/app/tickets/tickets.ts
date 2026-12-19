@@ -1,6 +1,7 @@
-import { Component, inject, signal, computed } from '@angular/core';
-import { RouterLink } from '@angular/router';
+import { Component, inject, computed } from '@angular/core';
+import { RouterLink, Router, ActivatedRoute } from '@angular/router';
 import { FormsModule } from '@angular/forms';
+import { toSignal } from '@angular/core/rxjs-interop';
 import { Ticket } from '../services/ticket';
 
 @Component({
@@ -12,8 +13,20 @@ import { Ticket } from '../services/ticket';
 export class Tickets {
 
   ticketService = inject(Ticket);
+  router = inject(Router);
+  route = inject(ActivatedRoute);
 
-  priority = signal('All');
+  queryParams = toSignal(this.route.queryParamMap);
+
+  priority = computed(() => {
+
+    const value = this.queryParams()?.get('priority');
+
+    return value && ['High', 'Medium', 'Low'].includes(value)
+      ? value
+      : 'All';
+
+  });
 
   filteredTickets = computed(() => {
 
@@ -26,4 +39,16 @@ export class Tickets {
     );
 
   });
+
+  changePriority(value: string) {
+
+    this.router.navigate([], {
+      relativeTo: this.route,
+      queryParams: {
+        priority: value === 'All' ? null : value
+      },
+      queryParamsHandling: 'merge'
+    });
+
+  }
 }

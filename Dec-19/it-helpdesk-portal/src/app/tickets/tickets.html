@@ -4,7 +4,7 @@
 
 <select
   [ngModel]="priority()"
-  (ngModelChange)="priority.set($event)"
+  (ngModelChange)="changePriority($event)"
 >
   <option value="All">All</option>
   <option value="High">High</option>

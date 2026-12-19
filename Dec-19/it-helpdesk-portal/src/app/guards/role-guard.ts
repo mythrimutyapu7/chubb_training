@@ -15,5 +15,5 @@ export const roleGuard: CanActivateFn = () => {
     return true;
   }
 
-  return router.createUrlTree(['/dashboard']);
+  return router.createUrlTree(['/access-denied']);
 };

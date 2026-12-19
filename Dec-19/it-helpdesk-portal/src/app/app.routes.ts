@@ -8,9 +8,11 @@ import { TicketDetails } from './ticket-details/ticket-details';
 import { Summary } from './summary/summary';
 import { Admin } from './admin/admin';
 import { NotFound } from './not-found/not-found';
+import { AccessDenied } from './access-denied/access-denied';
 
 import { authGuard } from './guards/auth-guard';
 import { roleGuard } from './guards/role-guard';
+import { ticketResolver } from './resolvers/ticket-resolver';
 
 export const routes: Routes = [
 
@@ -28,6 +30,7 @@ export const routes: Routes = [
     path: 'dashboard',
     component: Dashboard,
     canActivate: [authGuard],
+
     children: [
 
       {
@@ -43,13 +46,18 @@ export const routes: Routes = [
 
       {
         path: 'tickets/:id',
-        component: TicketDetails
+        component: TicketDetails,
+
+        resolve: {
+          ticket: ticketResolver
+        }
       },
-{
-  path: 'summary',
-  component: Summary,
-  canActivate: [roleGuard]
-}
+
+      {
+        path: 'summary',
+        component: Summary,
+        canActivate: [roleGuard]
+      }
 
     ]
   },
@@ -58,6 +66,11 @@ export const routes: Routes = [
     path: 'admin',
     component: Admin,
     canActivate: [authGuard, roleGuard]
+  },
+
+  {
+    path: 'access-denied',
+    component: AccessDenied
   },
 
   {

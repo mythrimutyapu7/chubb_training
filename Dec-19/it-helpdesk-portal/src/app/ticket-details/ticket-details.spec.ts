@@ -1,21 +1,34 @@
-import { ComponentFixture, TestBed } from '@angular/core/testing';
-import { TicketDetails } from './ticket-details';
+import { Component, inject, computed } from '@angular/core';
+import { ActivatedRoute, RouterLink } from '@angular/router';
+import { toSignal } from '@angular/core/rxjs-interop';
+import { Ticket } from '../services/ticket';
+import { Auth } from '../services/auth';
 
-describe('TicketDetails', () => {
-  let component: TicketDetails;
-  let fixture: ComponentFixture<TicketDetails>;
+@Component({
+  selector: 'app-ticket-details',
+  imports: [RouterLink],
+  templateUrl: './ticket-details.html',
+  styleUrl: './ticket-details.css'
+})
+export class TicketDetails {
 
-  beforeEach(async () => {
-    await TestBed.configureTestingModule({
-      imports: [TicketDetails],
-    }).compileComponents();
+  ticketService = inject(Ticket);
+  auth = inject(Auth);
+  route = inject(ActivatedRoute);
 
-    fixture = TestBed.createComponent(TicketDetails);
-    component = fixture.componentInstance;
-    await fixture.whenStable();
-  });
+  routeData = toSignal(this.route.data);
 
-  it('should create', () => {
-    expect(component).toBeTruthy();
-  });
-});
+  ticketId = computed(() =>
+    this.routeData()?.['ticket']?.id
+  );
+
+  ticket = computed(() =>
+    this.ticketService.getTicketById(this.ticketId())
+  );
+
+  resolveTicket() {
+
+    this.ticketService.resolveTicket(this.ticketId());
+
+  }
+}

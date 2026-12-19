@@ -1,49 +1,33 @@
-import { Injectable, inject, signal, computed } from '@angular/core';
-import { HttpClient } from '@angular/common/http';
-import { tap } from 'rxjs';
+import { HttpInterceptorFn } from '@angular/common/http';
+import { inject } from '@angular/core';
+import { Router } from '@angular/router';
+import { catchError, throwError } from 'rxjs';
+import { Auth } from './auth';
 
-interface LoginResponse {
-  accessToken: string;
-  username: string;
-  firstName: string;
-}
+export const errorInterceptor: HttpInterceptorFn = (req, next) => {
 
-@Injectable({
-  providedIn: 'root'
-})
-export class Auth {
+  const auth = inject(Auth);
+  const router = inject(Router);
 
-  http = inject(HttpClient);
+  return next(req).pipe(
 
-  token = signal(localStorage.getItem('accessToken') ?? '');
+    catchError(error => {
 
-  isLoggedIn = computed(() => this.token() !== '');
+      if (error.status === 401 &&
+          req.url === 'https://dummyjson.com/auth/me') {
 
-  login(username: string, password: string) {
+        console.log('Authentication failed');
 
-    return this.http.post<LoginResponse>(
-      'https://dummyjson.com/auth/login',
-      { username, password }
-    ).pipe(
+        auth.logout();
 
-      tap(response => {
+        router.navigate(['/login']);
 
-        localStorage.setItem('accessToken', response.accessToken);
+      }
 
-        this.token.set(response.accessToken);
+      return throwError(() => error);
 
-      })
+    })
 
-    );
+  );
 
-  }
-
-  logout() {
-
-    localStorage.removeItem('accessToken');
-
-    this.token.set('');
-
-  }
-
-}
+};

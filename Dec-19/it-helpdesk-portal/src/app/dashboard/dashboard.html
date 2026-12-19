@@ -1,0 +1,23 @@
+<h2>Dashboard</h2>
+
+<nav>
+
+  <a routerLink="tickets" routerLinkActive="active">
+    Tickets
+  </a>
+
+  @if (auth.isAdmin()) {
+
+    |
+
+    <a routerLink="summary" routerLinkActive="active">
+      Summary
+    </a>
+
+  }
+
+</nav>
+
+<hr>
+
+<router-outlet></router-outlet>

@@ -71,6 +71,33 @@ public class Program
 
 
 
+        Book b1 = new Book();
+        b1.BookId = 101;
+        b1.Title = "Atomic Habits";
+        b1.Author = "James Clear";
+        //b1.BorrowBook();
+
+
+
+
+
+
+
+        HotelRoom r = new HotelRoom();
+        r.RoomNumber = 101;
+        r.RoomType = "Deluxe";
+        r.PricePerNight = 2500;
+        r.CheckIn();
+        r.DisplayDetails();
+        Console.WriteLine($"Total Bill: {r.CalculateBill(3)}");
+        r.CheckOut();
+
+
+
+
+
+
+
         
     }
 }

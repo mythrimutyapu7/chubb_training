@@ -1,4 +1,5 @@
 ﻿
+
 using ConsoleDemo;
 
 public class Program
@@ -12,13 +13,56 @@ public class Program
         emp.Salary=1000000;
         //emp.DisplayDetails();
 
-        Calculator calc=new Calculator();
-        int a=10;
-        int b=2;
-        Console.WriteLine($"Addition: {calc.add(a,b)}");
-        Console.WriteLine($"Subtraction: {calc.sub(a, b)}");
-        Console.WriteLine($"Multiplication: {calc.mul(a, b)}");
-        Console.WriteLine($"Division: {calc.div(a, b)}");
+
+
+
+
+        // Calculator calc=new Calculator();
+        // int a=10;
+        // int b=2;
+        // Console.WriteLine($"Addition: {calc.add(a,b)}");
+        // Console.WriteLine($"Subtraction: {calc.sub(a, b)}");
+        // Console.WriteLine($"Multiplication: {calc.mul(a, b)}");
+        // Console.WriteLine($"Division: {calc.div(a, b)}");
+
+
+
+
+
+
+
+        Student s1=new Student();
+        s1.StudentId=101;
+        s1.Name="Mythri";
+        s1.Marks1=90;
+        s1.Marks2=100;
+        s1.Marks3=80;
+        //s1.DisplayDetails();
+        Student s2=new Student();
+        s2.StudentId = 102;
+        s2.Name = "Harsh";
+        s2.Marks1 = 85;
+        s2.Marks2 = 90;
+        s2.Marks3 = 80;
+        //s2.DisplayDetails();
+
+
+
+
+
+        //Reactanglee
+        Rectangle r1=new Rectangle();
+        r1.Length=20;
+        r1.Width=10;
+        Console.WriteLine($"R1 area: {r1.CalculateArea()}");
+        Console.WriteLine($"R1 perimeter: {r1.CalculatePerimeter()}");
+
+
+
+        
+
+
+
 
         
     }

@@ -49,4 +49,19 @@ describe('Counter Component', () => {
 
   });
 
+  it('should increment when the button is clicked', () => {
+
+  let button = fixture.nativeElement.querySelector('#increment');
+
+  button.click();
+
+  fixture.detectChanges();
+
+  let heading = fixture.nativeElement.querySelector('#count');
+
+  expect(heading.textContent.trim()).toBe('1');
+
+  });
+  
+
 });

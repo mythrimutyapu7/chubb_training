@@ -1,21 +1,43 @@
-import { ComponentFixture, TestBed } from '@angular/core/testing';
+import { TestBed } from '@angular/core/testing';
 import { Payroll } from './payroll';
+import { Salary } from '../salary';
+import { describe, it, expect, vi } from 'vitest';
 
-describe('Payroll', () => {
-  let component: Payroll;
-  let fixture: ComponentFixture<Payroll>;
+describe('Payroll Component', () => {
 
-  beforeEach(async () => {
-    await TestBed.configureTestingModule({
+  it('should calculate annual salary using mock service', () => {
+
+    const mockSalaryService = {
+
+      calculateAnnualSalary: vi.fn().mockReturnValue(999999)
+
+    };
+
+    TestBed.configureTestingModule({
+
       imports: [Payroll],
-    }).compileComponents();
 
-    fixture = TestBed.createComponent(Payroll);
-    component = fixture.componentInstance;
-    await fixture.whenStable();
+      providers: [
+        {
+          provide: Salary,
+          useValue: mockSalaryService
+        }
+      ]
+
+    });
+
+    const fixture = TestBed.createComponent(Payroll);
+
+    const component = fixture.componentInstance;
+
+    component.calculate();
+
+    expect(component.annualSalary()).toBe(999999);
+
+    expect(
+      mockSalaryService.calculateAnnualSalary
+    ).toHaveBeenCalledWith(50000);
+
   });
 
-  it('should create', () => {
-    expect(component).toBeTruthy();
-  });
 });

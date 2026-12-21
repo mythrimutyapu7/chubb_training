@@ -1,0 +1,17 @@
+/Users/mythrimutyapu/Documents/chubb_training/Dec-20/ConsoleDemo/bin/Debug/net10.0/ConsoleDemo
+/Users/mythrimutyapu/Documents/chubb_training/Dec-20/ConsoleDemo/bin/Debug/net10.0/ConsoleDemo.deps.json
+/Users/mythrimutyapu/Documents/chubb_training/Dec-20/ConsoleDemo/bin/Debug/net10.0/ConsoleDemo.runtimeconfig.json
+/Users/mythrimutyapu/Documents/chubb_training/Dec-20/ConsoleDemo/bin/Debug/net10.0/ConsoleDemo.runtimeconfig.dev.json
+/Users/mythrimutyapu/Documents/chubb_training/Dec-20/ConsoleDemo/bin/Debug/net10.0/ConsoleDemo.dll
+/Users/mythrimutyapu/Documents/chubb_training/Dec-20/ConsoleDemo/bin/Debug/net10.0/ConsoleDemo.pdb
+/Users/mythrimutyapu/Documents/chubb_training/Dec-20/ConsoleDemo/obj/Debug/net10.0/ConsoleDemo.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mythrimutyapu/Documents/chubb_training/Dec-20/ConsoleDemo/obj/Debug/net10.0/ConsoleDemo.AssemblyInfoInputs.cache
+/Users/mythrimutyapu/Documents/chubb_training/Dec-20/ConsoleDemo/obj/Debug/net10.0/ConsoleDemo.AssemblyInfo.cs
+/Users/mythrimutyapu/Documents/chubb_training/Dec-20/ConsoleDemo/obj/Debug/net10.0/ConsoleDemo.csproj.CoreCompileInputs.cache
+/Users/mythrimutyapu/Documents/chubb_training/Dec-20/ConsoleDemo/obj/Debug/net10.0/ConsoleDemo.sourcelink.json
+/Users/mythrimutyapu/Documents/chubb_training/Dec-20/ConsoleDemo/obj/Debug/net10.0/ConsoleDemo.dll
+/Users/mythrimutyapu/Documents/chubb_training/Dec-20/ConsoleDemo/obj/Debug/net10.0/refint/ConsoleDemo.dll
+/Users/mythrimutyapu/Documents/chubb_training/Dec-20/ConsoleDemo/obj/Debug/net10.0/ConsoleDemo.pdb
+/Users/mythrimutyapu/Documents/chubb_training/Dec-20/ConsoleDemo/obj/Debug/net10.0/ConsoleDemo.genruntimeconfig.cache
+/Users/mythrimutyapu/Documents/chubb_training/Dec-20/ConsoleDemo/obj/Debug/net10.0/ref/ConsoleDemo.dll
+/Users/mythrimutyapu/Documents/chubb_training/Dec-20/ConsoleDemo/obj/Debug/net10.0/ConsoleD.14CE8F7F.Up2Date

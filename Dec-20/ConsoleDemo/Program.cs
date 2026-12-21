@@ -54,12 +54,19 @@ public class Program
         Rectangle r1=new Rectangle();
         r1.Length=20;
         r1.Width=10;
-        Console.WriteLine($"R1 area: {r1.CalculateArea()}");
-        Console.WriteLine($"R1 perimeter: {r1.CalculatePerimeter()}");
+        //Console.WriteLine($"R1 area: {r1.CalculateArea()}");
+       // Console.WriteLine($"R1 perimeter: {r1.CalculatePerimeter()}");
 
 
 
-        
+        Vehicle v1 = new Vehicle();
+        v1.RegistrationNo = 1111;
+        v1.Brand = "Hyundai";
+        v1.Model = "Creta";
+        v1.Speed = 40;
+        v1.Accelerate(30);
+        v1.Brake(20);
+        //v1.DisplayDetails();
 
 
 

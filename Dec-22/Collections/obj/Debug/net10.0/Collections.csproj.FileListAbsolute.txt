@@ -1,0 +1,17 @@
+/Users/mythrimutyapu/Documents/chubb_training/Dec-22/Collections/obj/Debug/net10.0/Collections.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mythrimutyapu/Documents/chubb_training/Dec-22/Collections/obj/Debug/net10.0/Collections.AssemblyInfoInputs.cache
+/Users/mythrimutyapu/Documents/chubb_training/Dec-22/Collections/obj/Debug/net10.0/Collections.AssemblyInfo.cs
+/Users/mythrimutyapu/Documents/chubb_training/Dec-22/Collections/obj/Debug/net10.0/Collections.csproj.CoreCompileInputs.cache
+/Users/mythrimutyapu/Documents/chubb_training/Dec-22/Collections/obj/Debug/net10.0/Collections.sourcelink.json
+/Users/mythrimutyapu/Documents/chubb_training/Dec-22/Collections/bin/Debug/net10.0/Collections
+/Users/mythrimutyapu/Documents/chubb_training/Dec-22/Collections/bin/Debug/net10.0/Collections.deps.json
+/Users/mythrimutyapu/Documents/chubb_training/Dec-22/Collections/bin/Debug/net10.0/Collections.runtimeconfig.json
+/Users/mythrimutyapu/Documents/chubb_training/Dec-22/Collections/bin/Debug/net10.0/Collections.runtimeconfig.dev.json
+/Users/mythrimutyapu/Documents/chubb_training/Dec-22/Collections/bin/Debug/net10.0/Collections.dll
+/Users/mythrimutyapu/Documents/chubb_training/Dec-22/Collections/bin/Debug/net10.0/Collections.pdb
+/Users/mythrimutyapu/Documents/chubb_training/Dec-22/Collections/obj/Debug/net10.0/Collections.dll
+/Users/mythrimutyapu/Documents/chubb_training/Dec-22/Collections/obj/Debug/net10.0/refint/Collections.dll
+/Users/mythrimutyapu/Documents/chubb_training/Dec-22/Collections/obj/Debug/net10.0/Collections.pdb
+/Users/mythrimutyapu/Documents/chubb_training/Dec-22/Collections/obj/Debug/net10.0/Collections.genruntimeconfig.cache
+/Users/mythrimutyapu/Documents/chubb_training/Dec-22/Collections/obj/Debug/net10.0/ref/Collections.dll
+/Users/mythrimutyapu/Documents/chubb_training/Dec-22/Collections/obj/Debug/net10.0/Collecti.2997995D.Up2Date

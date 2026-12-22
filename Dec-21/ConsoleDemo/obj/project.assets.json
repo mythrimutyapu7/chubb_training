@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/mythrimutyapu/Documents/chubb_training/Dec-20/ConsoleDemo/ConsoleDemo.csproj",
+      "projectUniqueName": "/Users/mythrimutyapu/Documents/chubb_training/Dec-21/ConsoleDemo/ConsoleDemo.csproj",
       "projectName": "ConsoleDemo",
-      "projectPath": "/Users/mythrimutyapu/Documents/chubb_training/Dec-20/ConsoleDemo/ConsoleDemo.csproj",
+      "projectPath": "/Users/mythrimutyapu/Documents/chubb_training/Dec-21/ConsoleDemo/ConsoleDemo.csproj",
       "packagesPath": "/Users/mythrimutyapu/.nuget/packages/",
-      "outputPath": "/Users/mythrimutyapu/Documents/chubb_training/Dec-20/ConsoleDemo/obj/",
+      "outputPath": "/Users/mythrimutyapu/Documents/chubb_training/Dec-21/ConsoleDemo/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/Users/mythrimutyapu/.nuget/NuGet/NuGet.Config"

@@ -1,0 +1,17 @@
+/Users/mythrimutyapu/Documents/chubb_training/Dec-22/OOPAssignments/bin/Debug/net10.0/OOPAssignments
+/Users/mythrimutyapu/Documents/chubb_training/Dec-22/OOPAssignments/bin/Debug/net10.0/OOPAssignments.deps.json
+/Users/mythrimutyapu/Documents/chubb_training/Dec-22/OOPAssignments/bin/Debug/net10.0/OOPAssignments.runtimeconfig.json
+/Users/mythrimutyapu/Documents/chubb_training/Dec-22/OOPAssignments/bin/Debug/net10.0/OOPAssignments.runtimeconfig.dev.json
+/Users/mythrimutyapu/Documents/chubb_training/Dec-22/OOPAssignments/bin/Debug/net10.0/OOPAssignments.dll
+/Users/mythrimutyapu/Documents/chubb_training/Dec-22/OOPAssignments/bin/Debug/net10.0/OOPAssignments.pdb
+/Users/mythrimutyapu/Documents/chubb_training/Dec-22/OOPAssignments/obj/Debug/net10.0/OOPAssignments.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mythrimutyapu/Documents/chubb_training/Dec-22/OOPAssignments/obj/Debug/net10.0/OOPAssignments.AssemblyInfoInputs.cache
+/Users/mythrimutyapu/Documents/chubb_training/Dec-22/OOPAssignments/obj/Debug/net10.0/OOPAssignments.AssemblyInfo.cs
+/Users/mythrimutyapu/Documents/chubb_training/Dec-22/OOPAssignments/obj/Debug/net10.0/OOPAssignments.csproj.CoreCompileInputs.cache
+/Users/mythrimutyapu/Documents/chubb_training/Dec-22/OOPAssignments/obj/Debug/net10.0/OOPAssignments.sourcelink.json
+/Users/mythrimutyapu/Documents/chubb_training/Dec-22/OOPAssignments/obj/Debug/net10.0/OOPAssignments.dll
+/Users/mythrimutyapu/Documents/chubb_training/Dec-22/OOPAssignments/obj/Debug/net10.0/refint/OOPAssignments.dll
+/Users/mythrimutyapu/Documents/chubb_training/Dec-22/OOPAssignments/obj/Debug/net10.0/OOPAssignments.pdb
+/Users/mythrimutyapu/Documents/chubb_training/Dec-22/OOPAssignments/obj/Debug/net10.0/OOPAssignments.genruntimeconfig.cache
+/Users/mythrimutyapu/Documents/chubb_training/Dec-22/OOPAssignments/obj/Debug/net10.0/ref/OOPAssignments.dll
+/Users/mythrimutyapu/Documents/chubb_training/Dec-22/OOPAssignments/obj/Debug/net10.0/OOPAssig.D405C0D6.Up2Date

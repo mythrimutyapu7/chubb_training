@@ -1,0 +1,17 @@
+/Users/mythrimutyapu/Documents/chubb_training/Dec-22/Practice/bin/Debug/net10.0/Practice
+/Users/mythrimutyapu/Documents/chubb_training/Dec-22/Practice/bin/Debug/net10.0/Practice.deps.json
+/Users/mythrimutyapu/Documents/chubb_training/Dec-22/Practice/bin/Debug/net10.0/Practice.runtimeconfig.json
+/Users/mythrimutyapu/Documents/chubb_training/Dec-22/Practice/bin/Debug/net10.0/Practice.runtimeconfig.dev.json
+/Users/mythrimutyapu/Documents/chubb_training/Dec-22/Practice/bin/Debug/net10.0/Practice.dll
+/Users/mythrimutyapu/Documents/chubb_training/Dec-22/Practice/bin/Debug/net10.0/Practice.pdb
+/Users/mythrimutyapu/Documents/chubb_training/Dec-22/Practice/obj/Debug/net10.0/Practice.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mythrimutyapu/Documents/chubb_training/Dec-22/Practice/obj/Debug/net10.0/Practice.AssemblyInfoInputs.cache
+/Users/mythrimutyapu/Documents/chubb_training/Dec-22/Practice/obj/Debug/net10.0/Practice.AssemblyInfo.cs
+/Users/mythrimutyapu/Documents/chubb_training/Dec-22/Practice/obj/Debug/net10.0/Practice.csproj.CoreCompileInputs.cache
+/Users/mythrimutyapu/Documents/chubb_training/Dec-22/Practice/obj/Debug/net10.0/Practice.sourcelink.json
+/Users/mythrimutyapu/Documents/chubb_training/Dec-22/Practice/obj/Debug/net10.0/Practice.dll
+/Users/mythrimutyapu/Documents/chubb_training/Dec-22/Practice/obj/Debug/net10.0/refint/Practice.dll
+/Users/mythrimutyapu/Documents/chubb_training/Dec-22/Practice/obj/Debug/net10.0/Practice.pdb
+/Users/mythrimutyapu/Documents/chubb_training/Dec-22/Practice/obj/Debug/net10.0/Practice.genruntimeconfig.cache
+/Users/mythrimutyapu/Documents/chubb_training/Dec-22/Practice/obj/Debug/net10.0/ref/Practice.dll
+/Users/mythrimutyapu/Documents/chubb_training/Dec-22/Practice/obj/Debug/net10.0/Practice.csproj.Up2Date

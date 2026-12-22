@@ -32,5 +32,12 @@ class Program
         // Car c=new Car();
         // c.startCar();
 
+
+
+        //open close principle
+        ReportService report=new ReportService();
+        report.Generate(new PDFReport());
+
+
     }
 }

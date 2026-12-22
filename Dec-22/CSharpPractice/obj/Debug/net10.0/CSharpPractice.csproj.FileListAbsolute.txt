@@ -1,0 +1,17 @@
+/Users/mythrimutyapu/Documents/chubb_training/Dec-22/CSharpPractice/bin/Debug/net10.0/CSharpPractice
+/Users/mythrimutyapu/Documents/chubb_training/Dec-22/CSharpPractice/bin/Debug/net10.0/CSharpPractice.deps.json
+/Users/mythrimutyapu/Documents/chubb_training/Dec-22/CSharpPractice/bin/Debug/net10.0/CSharpPractice.runtimeconfig.json
+/Users/mythrimutyapu/Documents/chubb_training/Dec-22/CSharpPractice/bin/Debug/net10.0/CSharpPractice.runtimeconfig.dev.json
+/Users/mythrimutyapu/Documents/chubb_training/Dec-22/CSharpPractice/bin/Debug/net10.0/CSharpPractice.dll
+/Users/mythrimutyapu/Documents/chubb_training/Dec-22/CSharpPractice/bin/Debug/net10.0/CSharpPractice.pdb
+/Users/mythrimutyapu/Documents/chubb_training/Dec-22/CSharpPractice/obj/Debug/net10.0/CSharpPractice.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mythrimutyapu/Documents/chubb_training/Dec-22/CSharpPractice/obj/Debug/net10.0/CSharpPractice.AssemblyInfoInputs.cache
+/Users/mythrimutyapu/Documents/chubb_training/Dec-22/CSharpPractice/obj/Debug/net10.0/CSharpPractice.AssemblyInfo.cs
+/Users/mythrimutyapu/Documents/chubb_training/Dec-22/CSharpPractice/obj/Debug/net10.0/CSharpPractice.csproj.CoreCompileInputs.cache
+/Users/mythrimutyapu/Documents/chubb_training/Dec-22/CSharpPractice/obj/Debug/net10.0/CSharpPractice.sourcelink.json
+/Users/mythrimutyapu/Documents/chubb_training/Dec-22/CSharpPractice/obj/Debug/net10.0/CSharpPractice.dll
+/Users/mythrimutyapu/Documents/chubb_training/Dec-22/CSharpPractice/obj/Debug/net10.0/refint/CSharpPractice.dll
+/Users/mythrimutyapu/Documents/chubb_training/Dec-22/CSharpPractice/obj/Debug/net10.0/CSharpPractice.pdb
+/Users/mythrimutyapu/Documents/chubb_training/Dec-22/CSharpPractice/obj/Debug/net10.0/CSharpPractice.genruntimeconfig.cache
+/Users/mythrimutyapu/Documents/chubb_training/Dec-22/CSharpPractice/obj/Debug/net10.0/ref/CSharpPractice.dll
+/Users/mythrimutyapu/Documents/chubb_training/Dec-22/CSharpPractice/obj/Debug/net10.0/CSharpPr.ADD6C8EA.Up2Date

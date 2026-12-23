@@ -173,116 +173,116 @@
 
 using CollectionAssignment;
 
-class Program
-{
-    public static void Main(string[] args)
-    {
-        Queue<Ticket> pending = new Queue<Ticket>();
-        Stack<Ticket> resolved = new Stack<Ticket>();
+// class Program
+// {
+//     public static void Main(string[] args)
+//     {
+//         Queue<Ticket> pending = new Queue<Ticket>();
+//         Stack<Ticket> resolved = new Stack<Ticket>();
 
-        pending.Enqueue(new Ticket(101,"Password reset","Pending"));
-        pending.Enqueue(new Ticket(102,"Network issue","Pending"));
-        pending.Enqueue(new Ticket(103,"Software installation","Pending"));
-        pending.Enqueue(new Ticket(104,"Printer issue","Pending"));
-        pending.Enqueue(new Ticket(105,"Email configuration","Pending"));
-
-
-        // Add new ticket
-        Ticket newTicket = new Ticket(106,"Login issue","Pending");
-
-        bool exists = false;
-
-        foreach(Ticket t in pending)
-        {
-            if(t.TicketId == newTicket.TicketId)
-            {
-                exists = true;
-                break;
-            }
-        }
-
-        foreach(Ticket t in resolved)
-        {
-            if(t.TicketId == newTicket.TicketId)
-            {
-                exists = true;
-                break;
-            }
-        }
-
-        if(exists)
-        {
-            Console.WriteLine("Ticket already exists");
-        }
-        else
-        {
-            pending.Enqueue(newTicket);
-            Console.WriteLine("New ticket added");
-        }
+//         pending.Enqueue(new Ticket(101,"Password reset","Pending"));
+//         pending.Enqueue(new Ticket(102,"Network issue","Pending"));
+//         pending.Enqueue(new Ticket(103,"Software installation","Pending"));
+//         pending.Enqueue(new Ticket(104,"Printer issue","Pending"));
+//         pending.Enqueue(new Ticket(105,"Email configuration","Pending"));
 
 
-        // Process tickets in FIFO order
-        // Change status and move to resolved stack
-        for(int i = 0; i < 2; i++)
-        {
-            if(pending.Count > 0)
-            {
-                Ticket processed = pending.Dequeue();
-                processed.Status = "Resolved";
-                resolved.Push(processed);
+//         // Add new ticket
+//         Ticket newTicket = new Ticket(106,"Login issue","Pending");
 
-                Console.WriteLine("Ticket resolved:");
-                processed.DisplayDetails();
-            }
-            else
-            {
-                Console.WriteLine("No pending tickets");
-            }
-        }
+//         bool exists = false;
 
+//         foreach(Ticket t in pending)
+//         {
+//             if(t.TicketId == newTicket.TicketId)
+//             {
+//                 exists = true;
+//                 break;
+//             }
+//         }
 
-        // Display pending tickets
-        Console.WriteLine("Pending tickets:");
+//         foreach(Ticket t in resolved)
+//         {
+//             if(t.TicketId == newTicket.TicketId)
+//             {
+//                 exists = true;
+//                 break;
+//             }
+//         }
 
-        foreach(Ticket t in pending)
-        {
-            t.DisplayDetails();
-        }
-
-
-        // Most recently resolved ticket
-        if(resolved.Count > 0)
-        {
-            Console.WriteLine("Recently resolved ticket:");
-            resolved.Peek().DisplayDetails();
-        }
-        else
-        {
-            Console.WriteLine("No resolved tickets");
-        }
+//         if(exists)
+//         {
+//             Console.WriteLine("Ticket already exists");
+//         }
+//         else
+//         {
+//             pending.Enqueue(newTicket);
+//             Console.WriteLine("New ticket added");
+//         }
 
 
-        // Reopen recently resolved ticket
-        if(resolved.Count > 0)
-        {
-            Ticket reopen = resolved.Pop();
-            reopen.Status = "Pending";
-            pending.Enqueue(reopen);
+//         // Process tickets in FIFO order
+//         // Change status and move to resolved stack
+//         for(int i = 0; i < 2; i++)
+//         {
+//             if(pending.Count > 0)
+//             {
+//                 Ticket processed = pending.Dequeue();
+//                 processed.Status = "Resolved";
+//                 resolved.Push(processed);
 
-            Console.WriteLine("Ticket reopened:");
-            reopen.DisplayDetails();
-        }
-        else
-        {
-            Console.WriteLine("No tickets to reopen");
-        }
+//                 Console.WriteLine("Ticket resolved:");
+//                 processed.DisplayDetails();
+//             }
+//             else
+//             {
+//                 Console.WriteLine("No pending tickets");
+//             }
+//         }
 
 
-        // Display ticket counts
-        Console.WriteLine("Pending tickets: " + pending.Count);
-        Console.WriteLine("Resolved tickets: " + resolved.Count);
-    }
-}
+//         // Display pending tickets
+//         Console.WriteLine("Pending tickets:");
+
+//         foreach(Ticket t in pending)
+//         {
+//             t.DisplayDetails();
+//         }
+
+
+//         // Most recently resolved ticket
+//         if(resolved.Count > 0)
+//         {
+//             Console.WriteLine("Recently resolved ticket:");
+//             resolved.Peek().DisplayDetails();
+//         }
+//         else
+//         {
+//             Console.WriteLine("No resolved tickets");
+//         }
+
+
+//         // Reopen recently resolved ticket
+//         if(resolved.Count > 0)
+//         {
+//             Ticket reopen = resolved.Pop();
+//             reopen.Status = "Pending";
+//             pending.Enqueue(reopen);
+
+//             Console.WriteLine("Ticket reopened:");
+//             reopen.DisplayDetails();
+//         }
+//         else
+//         {
+//             Console.WriteLine("No tickets to reopen");
+//         }
+
+
+//         // Display ticket counts
+//         Console.WriteLine("Pending tickets: " + pending.Count);
+//         Console.WriteLine("Resolved tickets: " + resolved.Count);
+//     }
+// }
 
 
 
@@ -425,3 +425,39 @@ class Program
 //         Console.WriteLine("Total unique participants: " + unique.Count);
 //     }
 // }
+
+
+
+
+
+
+using System;
+
+class Program
+{
+    public delegate double DeliveryCharge(double distance);
+
+    public static double StandardDelivery(double distance)
+    {
+        return distance * 10;
+    }
+
+    public static double ExpressDelivery(double distance)
+    {
+        return distance * 20;
+    }
+
+    public static void ProcessDelivery(double distance, DeliveryCharge calculate)
+    {
+        double charge = calculate(distance);
+
+        Console.WriteLine("Delivery charge: " + charge);
+    }
+
+    public static void Main(string[] args)
+    {
+        ProcessDelivery(15, StandardDelivery);
+
+        ProcessDelivery(15, ExpressDelivery);
+    }
+}

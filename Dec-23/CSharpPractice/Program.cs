@@ -112,45 +112,115 @@
 
 
 
-using System;
-using System.Collections.Generic;
+// using System;
+// using System.Collections.Generic;
 
-class Program
-{
-    public static void Main(string[] args)
-    {
-        Queue<int> numbers = new Queue<int>();
+// class Program
+// {
+//     public static void Main(string[] args)
+//     {
+//         Queue<int> numbers = new Queue<int>();
 
-        // Add elements
-        numbers.Enqueue(10);
-        numbers.Enqueue(20);
-        numbers.Enqueue(30);
-        numbers.Enqueue(40);
+//         // Add elements
+//         numbers.Enqueue(10);
+//         numbers.Enqueue(20);
+//         numbers.Enqueue(30);
+//         numbers.Enqueue(40);
 
-        Console.WriteLine("Queue: " + string.Join(", ", numbers));
+//         Console.WriteLine("Queue: " + string.Join(", ", numbers));
 
-        // Read first element
-        Console.WriteLine("Peek: " + numbers.Peek());
+//         // Read first element
+//         Console.WriteLine("Peek: " + numbers.Peek());
 
-        // Remove first element
-        Console.WriteLine("Removed: " + numbers.Dequeue());
+//         // Remove first element
+//         Console.WriteLine("Removed: " + numbers.Dequeue());
 
-        Console.WriteLine("Queue: " + string.Join(", ", numbers));
+//         Console.WriteLine("Queue: " + string.Join(", ", numbers));
 
-        // Search
-        Console.WriteLine("Contains 20: " + numbers.Contains(20));
+//         // Search
+//         Console.WriteLine("Contains 20: " + numbers.Contains(20));
 
-        // Count
-        Console.WriteLine("Count: " + numbers.Count);
+//         // Count
+//         Console.WriteLine("Count: " + numbers.Count);
 
-        // Add another element
-        numbers.Enqueue(50);
+//         // Add another element
+//         numbers.Enqueue(50);
 
-        Console.WriteLine("Queue: " + string.Join(", ", numbers));
+//         Console.WriteLine("Queue: " + string.Join(", ", numbers));
 
-        // Clear
-        numbers.Clear();
+//         // Clear
+//         numbers.Clear();
 
-        Console.WriteLine("Count: " + numbers.Count);
-    }
-}
+//         Console.WriteLine("Count: " + numbers.Count);
+//     }
+// }
+
+
+
+
+
+
+
+
+
+
+
+  using System;
+  using System.Collections.Generic;
+
+  class Program
+  {
+      public static void Main(string[] args)
+      {
+          SortedDictionary<int, string> employees =
+              new SortedDictionary<int, string>();
+
+          // 1. Add elements in random order
+          employees.Add(104, "Sneha");
+          employees.Add(102, "Priya");
+          employees.Add(105, "Kiran");
+          employees.Add(101, "Rahul");
+          employees.Add(103, "Arjun");
+
+          // 2. Display all elements
+          foreach (var emp in employees)
+          {
+              Console.WriteLine($"{emp.Key} - {emp.Value}");
+          }
+
+          // 3. Access by key
+          Console.WriteLine("Employee: " + employees[102]);
+
+          // 4. Update a value
+          employees[102] = "Anjali";
+
+          // 5. Remove an element
+          employees.Remove(103);
+
+          // 6. Search by key
+          Console.WriteLine("Key exists: " + employees.ContainsKey(101));
+
+          // 7. Search by value
+          Console.WriteLine("Value exists: " + employees.ContainsValue("Rahul"));
+
+          // 8. Safely retrieve an element
+          if (employees.TryGetValue(104, out string? name))
+          {
+              Console.WriteLine("Found: " + name);
+          }
+
+          // 9. Count elements
+          Console.WriteLine("Count: " + employees.Count);
+
+          // 10. Display updated collection
+          Console.WriteLine("Updated collection:");
+
+          foreach (var emp in employees)
+          {
+              Console.WriteLine($"{emp.Key} - {emp.Value}");
+          }
+
+          // 11. Clear collection
+          employees.Clear();
+      }
+  }

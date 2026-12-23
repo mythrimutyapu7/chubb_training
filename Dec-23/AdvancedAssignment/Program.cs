@@ -1,6 +1,7 @@
 ﻿using AdvancedAssignment;
  using System.Linq;
 
+//Ex-1
 // class Program
 // {
 //     public static void Main(string[] args)
@@ -106,7 +107,7 @@
 
 
 
-
+//Ex-2
 // class Program
 // {
 //     public delegate int DeliveryCharge(int distance);
@@ -178,7 +179,7 @@
 
 
 
-
+//Ex-3
 // class Program
 // {
 //     public static void SendAlert(int temperature)
@@ -221,3 +222,85 @@
 
 
 
+
+
+
+
+
+
+
+
+
+//Ex-4
+// class Program
+// {
+//     public static void Main(string[] args)
+//     {
+//         List<Student> students = new List<Student>()
+//         {
+//             new Student(101,"Rahul",1),
+//             new Student(102,"Priya",2),
+//             new Student(103,"Amit",1),
+//             new Student(104,"Sneha",3),
+//             new Student(105,"Kiran",5)
+//         };
+
+//         List<Course> courses = new List<Course>()
+//         {
+//             new Course(1,"C#"),
+//             new Course(2,"Angular"),
+//             new Course(3,"SQL"),
+//             new Course(4,"Python")
+//         };
+
+
+//         // Inner join
+//         var innerJoin = from s in students
+//                         join c in courses
+//                         on s.CourseId equals c.CourseId
+//                         select new
+//                         {
+//                             s.Name,
+//                             c.CourseName
+//                         };
+
+//         Console.WriteLine("Inner Join:");
+
+//         foreach(var item in innerJoin)
+//         {
+//             Console.WriteLine(item.Name + " " + item.CourseName);
+//         }
+
+
+//         // Left join
+//         var leftJoin = from s in students
+//                        join c in courses
+//                        on s.CourseId equals c.CourseId into result
+//                        from c in result.DefaultIfEmpty()
+//                        select new
+//                        {
+//                            s.Name,
+//                            CourseName = c == null
+//                                ? "Not Assigned"
+//                                : c.CourseName
+//                        };
+
+//         Console.WriteLine("Left Join:");
+
+//         foreach(var item in leftJoin)
+//         {
+//             Console.WriteLine(item.Name + " " + item.CourseName);
+//         }
+
+
+//         // Group students by CourseId
+//         var grouped = students.GroupBy(s => s.CourseId);
+
+//         Console.WriteLine("Student count:");
+
+//         foreach(var group in grouped)
+//         {
+//             Console.WriteLine(group.Key + ": " + group.Count());
+//         }
+//     }
+// }

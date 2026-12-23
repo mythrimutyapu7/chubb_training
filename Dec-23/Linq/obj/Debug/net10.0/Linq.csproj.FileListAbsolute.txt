@@ -1,0 +1,17 @@
+/Users/mythrimutyapu/Documents/chubb_training/Dec-23/Linq/bin/Debug/net10.0/Linq
+/Users/mythrimutyapu/Documents/chubb_training/Dec-23/Linq/bin/Debug/net10.0/Linq.deps.json
+/Users/mythrimutyapu/Documents/chubb_training/Dec-23/Linq/bin/Debug/net10.0/Linq.runtimeconfig.json
+/Users/mythrimutyapu/Documents/chubb_training/Dec-23/Linq/bin/Debug/net10.0/Linq.runtimeconfig.dev.json
+/Users/mythrimutyapu/Documents/chubb_training/Dec-23/Linq/bin/Debug/net10.0/Linq.dll
+/Users/mythrimutyapu/Documents/chubb_training/Dec-23/Linq/bin/Debug/net10.0/Linq.pdb
+/Users/mythrimutyapu/Documents/chubb_training/Dec-23/Linq/obj/Debug/net10.0/Linq.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mythrimutyapu/Documents/chubb_training/Dec-23/Linq/obj/Debug/net10.0/Linq.AssemblyInfoInputs.cache
+/Users/mythrimutyapu/Documents/chubb_training/Dec-23/Linq/obj/Debug/net10.0/Linq.AssemblyInfo.cs
+/Users/mythrimutyapu/Documents/chubb_training/Dec-23/Linq/obj/Debug/net10.0/Linq.csproj.CoreCompileInputs.cache
+/Users/mythrimutyapu/Documents/chubb_training/Dec-23/Linq/obj/Debug/net10.0/Linq.sourcelink.json
+/Users/mythrimutyapu/Documents/chubb_training/Dec-23/Linq/obj/Debug/net10.0/Linq.dll
+/Users/mythrimutyapu/Documents/chubb_training/Dec-23/Linq/obj/Debug/net10.0/refint/Linq.dll
+/Users/mythrimutyapu/Documents/chubb_training/Dec-23/Linq/obj/Debug/net10.0/Linq.pdb
+/Users/mythrimutyapu/Documents/chubb_training/Dec-23/Linq/obj/Debug/net10.0/Linq.genruntimeconfig.cache
+/Users/mythrimutyapu/Documents/chubb_training/Dec-23/Linq/obj/Debug/net10.0/ref/Linq.dll
+/Users/mythrimutyapu/Documents/chubb_training/Dec-23/Linq/obj/Debug/net10.0/Linq.csproj.Up2Date

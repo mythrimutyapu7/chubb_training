@@ -436,3 +436,42 @@
 
 
 
+//Ex-7
+using OrderProcessing;
+
+class Program
+{
+    public static void Main(string[] args)
+    {
+        Product product = new Product();
+
+        try
+        {
+            Console.WriteLine("Enter quantity:");
+
+            int quantity = int.Parse(Console.ReadLine() ?? "");
+
+            product.Purchase(quantity);
+        }
+        catch(FormatException)
+        {
+            Console.WriteLine("Invalid numeric input");
+        }
+        catch(ArgumentException ex)
+        {
+            Console.WriteLine(ex.Message);
+        }
+        catch(InsufficientStockException ex)
+        {
+            Console.WriteLine(ex.Message);
+        }
+        catch(OverflowException)
+        {
+            Console.WriteLine("Quantity is too large or too small");
+        }
+        finally
+        {
+            Console.WriteLine("Order processing completed");
+        }
+    }
+}

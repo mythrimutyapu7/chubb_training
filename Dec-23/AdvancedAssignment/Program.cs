@@ -165,3 +165,59 @@
 //             CalculateDelivery(distance, premium));
 //     }
 // }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// class Program
+// {
+//     public static void SendAlert(int temperature)
+//     {
+//         Console.WriteLine("Alert! High temperature: " + temperature);
+//     }
+
+//     public static void LogTemperature(int temperature)
+//     {
+//         Console.WriteLine("Temperature logged: " + temperature);
+//     }
+
+//     public static void Main(string[] args)
+//     {
+//         TemperatureSensor sensor = new TemperatureSensor();
+
+//         // Subscribe to event
+//         sensor.TemperatureExceeded += SendAlert;
+//         sensor.TemperatureExceeded += LogTemperature;
+
+
+//         // Update temperatures
+//         sensor.UpdateTemperature(30);
+//         sensor.UpdateTemperature(38);
+//         sensor.UpdateTemperature(42);
+//         sensor.UpdateTemperature(45);
+
+
+//         // Unsubscribe SendAlert
+//         sensor.TemperatureExceeded -= SendAlert;
+
+//         Console.WriteLine("SendAlert unsubscribed");
+
+//         sensor.UpdateTemperature(50);
+//     }
+// }
+
+
+
+
+
+

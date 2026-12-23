@@ -304,3 +304,135 @@
 //         }
 //     }
 // }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+//Ex-5
+// class Program
+// {
+//     public static void Main(string[] args)
+//     {
+//         string text = "Welcome to C Sharp";
+//         string word = "madam";
+
+//         Console.WriteLine("Word count: " + text.WordCount());
+
+//         Console.WriteLine("Reversed text: " + text.ReverseText());
+
+//         Console.WriteLine("Palindrome: " + word.IsPalindrome());
+
+//         Console.WriteLine("Without spaces: " + text.RemoveSpaces());
+//     }
+// }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+//Ex-6
+// class Program
+// {
+//     public static void Main(string[] args)
+//     {
+//         List<SupportTicket> tickets = new List<SupportTicket>()
+//         {
+//             new SupportTicket(101,"Network issue",1,"Open"),
+//             new SupportTicket(102,"Password reset",2,"Closed"),
+//             new SupportTicket(103,"Software issue",3,"Open"),
+//             new SupportTicket(104,"Printer issue",4,"Pending"),
+//             new SupportTicket(105,"Email issue",5,"Open")
+//         };
+
+
+//         // Switch expression
+//         foreach(SupportTicket t in tickets)
+//         {
+//             string classification = t.Priority switch
+//             {
+//                 1 => "Critical",
+//                 2 => "High",
+//                 3 => "Medium",
+//                 4 => "Low",
+//                 _ => "Invalid"
+//             };
+
+//             Console.WriteLine($"{t.TicketId} {t.Description} {classification}");
+//         }
+
+
+//         // Property pattern matching
+//         Console.WriteLine("Critical open tickets:");
+
+//         foreach(SupportTicket t in tickets)
+//         {
+//             if(t is { Priority: 1, Status: "Open" })
+//             {
+//                 Console.WriteLine(t.TicketId + " " + t.Description);
+//             }
+//         }
+
+
+//         // Null pattern matching
+//         SupportTicket? ticket = tickets.Find(t => t.TicketId == 110);
+
+//         if(ticket is null)
+//         {
+//             Console.WriteLine("Ticket not found");
+//         }
+//         else
+//         {
+//             Console.WriteLine(ticket.Description);
+//         }
+//     }
+// }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

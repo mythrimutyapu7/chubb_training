@@ -63,6 +63,55 @@
 
 
 
+// using System;
+// using System.Collections.Generic;
+
+// class Program
+// {
+//     public static void Main(string[] args)
+//     {
+//         Stack<int> numbers = new Stack<int>();
+
+//         numbers.Push(10);
+//         numbers.Push(20);
+//         numbers.Push(30);
+//         numbers.Push(40);
+
+//         Console.WriteLine("Stack: " + string.Join(", ", numbers));
+
+//         Console.WriteLine("Peek: " + numbers.Peek()); // 40 -- read the element
+
+//         Console.WriteLine("After Peek: " + string.Join(", ", numbers));
+
+//         Console.WriteLine("Popped: " + numbers.Pop()); // 40 -- read the element and remove
+
+//         Console.WriteLine("After Pop: " + string.Join(", ", numbers));
+
+//         Console.WriteLine("Contains 20: " + numbers.Contains(20));
+
+//         Console.WriteLine("Count: " + numbers.Count);
+
+//         numbers.Push(50);
+
+//         Console.WriteLine("After Push: " + string.Join(", ", numbers));
+
+//         numbers.Clear();
+
+//         Console.WriteLine("After Clear - Count: " + numbers.Count);
+//     }
+
+
+//     // google --- amazon --- flipkart --- stackoverflow -- history object of browser
+// }
+
+
+
+
+
+
+
+
+
 using System;
 using System.Collections.Generic;
 
@@ -70,36 +119,38 @@ class Program
 {
     public static void Main(string[] args)
     {
-        Stack<int> numbers = new Stack<int>();
+        Queue<int> numbers = new Queue<int>();
 
-        numbers.Push(10);
-        numbers.Push(20);
-        numbers.Push(30);
-        numbers.Push(40);
+        // Add elements
+        numbers.Enqueue(10);
+        numbers.Enqueue(20);
+        numbers.Enqueue(30);
+        numbers.Enqueue(40);
 
-        Console.WriteLine("Stack: " + string.Join(", ", numbers));
+        Console.WriteLine("Queue: " + string.Join(", ", numbers));
 
-        Console.WriteLine("Peek: " + numbers.Peek()); // 40 -- read the element
+        // Read first element
+        Console.WriteLine("Peek: " + numbers.Peek());
 
-        Console.WriteLine("After Peek: " + string.Join(", ", numbers));
+        // Remove first element
+        Console.WriteLine("Removed: " + numbers.Dequeue());
 
-        Console.WriteLine("Popped: " + numbers.Pop()); // 40 -- read the element and remove
+        Console.WriteLine("Queue: " + string.Join(", ", numbers));
 
-        Console.WriteLine("After Pop: " + string.Join(", ", numbers));
-
+        // Search
         Console.WriteLine("Contains 20: " + numbers.Contains(20));
 
+        // Count
         Console.WriteLine("Count: " + numbers.Count);
 
-        numbers.Push(50);
+        // Add another element
+        numbers.Enqueue(50);
 
-        Console.WriteLine("After Push: " + string.Join(", ", numbers));
+        Console.WriteLine("Queue: " + string.Join(", ", numbers));
 
+        // Clear
         numbers.Clear();
 
-        Console.WriteLine("After Clear - Count: " + numbers.Count);
+        Console.WriteLine("Count: " + numbers.Count);
     }
-
-
-    // google --- amazon --- flipkart --- stackoverflow -- history object of browser
 }

@@ -1,0 +1,17 @@
+/Users/mythrimutyapu/Documents/chubb_training/Dec-23/CollectionAssignment/bin/Debug/net10.0/CollectionAssignment
+/Users/mythrimutyapu/Documents/chubb_training/Dec-23/CollectionAssignment/bin/Debug/net10.0/CollectionAssignment.deps.json
+/Users/mythrimutyapu/Documents/chubb_training/Dec-23/CollectionAssignment/bin/Debug/net10.0/CollectionAssignment.runtimeconfig.json
+/Users/mythrimutyapu/Documents/chubb_training/Dec-23/CollectionAssignment/bin/Debug/net10.0/CollectionAssignment.runtimeconfig.dev.json
+/Users/mythrimutyapu/Documents/chubb_training/Dec-23/CollectionAssignment/bin/Debug/net10.0/CollectionAssignment.dll
+/Users/mythrimutyapu/Documents/chubb_training/Dec-23/CollectionAssignment/bin/Debug/net10.0/CollectionAssignment.pdb
+/Users/mythrimutyapu/Documents/chubb_training/Dec-23/CollectionAssignment/obj/Debug/net10.0/CollectionAssignment.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mythrimutyapu/Documents/chubb_training/Dec-23/CollectionAssignment/obj/Debug/net10.0/CollectionAssignment.AssemblyInfoInputs.cache
+/Users/mythrimutyapu/Documents/chubb_training/Dec-23/CollectionAssignment/obj/Debug/net10.0/CollectionAssignment.AssemblyInfo.cs
+/Users/mythrimutyapu/Documents/chubb_training/Dec-23/CollectionAssignment/obj/Debug/net10.0/CollectionAssignment.csproj.CoreCompileInputs.cache
+/Users/mythrimutyapu/Documents/chubb_training/Dec-23/CollectionAssignment/obj/Debug/net10.0/CollectionAssignment.sourcelink.json
+/Users/mythrimutyapu/Documents/chubb_training/Dec-23/CollectionAssignment/obj/Debug/net10.0/CollectionAssignment.dll
+/Users/mythrimutyapu/Documents/chubb_training/Dec-23/CollectionAssignment/obj/Debug/net10.0/refint/CollectionAssignment.dll
+/Users/mythrimutyapu/Documents/chubb_training/Dec-23/CollectionAssignment/obj/Debug/net10.0/CollectionAssignment.pdb
+/Users/mythrimutyapu/Documents/chubb_training/Dec-23/CollectionAssignment/obj/Debug/net10.0/CollectionAssignment.genruntimeconfig.cache
+/Users/mythrimutyapu/Documents/chubb_training/Dec-23/CollectionAssignment/obj/Debug/net10.0/ref/CollectionAssignment.dll
+/Users/mythrimutyapu/Documents/chubb_training/Dec-23/CollectionAssignment/obj/Debug/net10.0/Collecti.4C994BEA.Up2Date

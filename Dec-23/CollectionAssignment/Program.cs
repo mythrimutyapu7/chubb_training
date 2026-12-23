@@ -431,33 +431,95 @@ using CollectionAssignment;
 
 
 
+// using System;
+
+// class Program
+// {
+//     public delegate double DeliveryCharge(double distance);
+
+//     public static double StandardDelivery(double distance)
+//     {
+//         return distance * 10;
+//     }
+
+//     public static double ExpressDelivery(double distance)
+//     {
+//         return distance * 20;
+//     }
+
+//     public static void ProcessDelivery(double distance, DeliveryCharge calculate)
+//     {
+//         double charge = calculate(distance);
+
+//         Console.WriteLine("Delivery charge: " + charge);
+//     }
+
+//     public static void Main(string[] args)
+//     {
+//         ProcessDelivery(15, StandardDelivery);
+
+//         ProcessDelivery(15, ExpressDelivery);
+//     }
+// }
+
+
+
+
+
+
+
+
+
+
 using System;
+
+class OrderService
+{
+    public delegate void OrderHandler(string orderId);
+
+    public event OrderHandler? OrderPlaced;
+
+    public void PlaceOrder(string orderId)
+    {
+        Console.WriteLine("Order placed: " + orderId);
+
+        OrderPlaced?.Invoke(orderId);
+    }
+}
 
 class Program
 {
-    public delegate double DeliveryCharge(double distance);
-
-    public static double StandardDelivery(double distance)
+    public static void SendEmail(string orderId)
     {
-        return distance * 10;
+        Console.WriteLine("Email sent for: " + orderId);
     }
 
-    public static double ExpressDelivery(double distance)
+    public static void SendSMS(string orderId)
     {
-        return distance * 20;
+        Console.WriteLine("SMS sent for: " + orderId);
     }
 
-    public static void ProcessDelivery(double distance, DeliveryCharge calculate)
+    public static void NotifyWarehouse(string orderId)
     {
-        double charge = calculate(distance);
-
-        Console.WriteLine("Delivery charge: " + charge);
+        Console.WriteLine("Warehouse notified: " + orderId);
     }
 
     public static void Main(string[] args)
     {
-        ProcessDelivery(15, StandardDelivery);
+        OrderService service = new OrderService();
 
-        ProcessDelivery(15, ExpressDelivery);
+        // Subscribe to the event
+        service.OrderPlaced += SendEmail;
+        service.OrderPlaced += SendSMS;
+        service.OrderPlaced += NotifyWarehouse;
+
+        service.PlaceOrder("ORD101");
+
+        // Unsubscribe from the event
+        service.OrderPlaced -= SendSMS;
+
+        Console.WriteLine();
+
+        service.PlaceOrder("ORD102");
     }
 }

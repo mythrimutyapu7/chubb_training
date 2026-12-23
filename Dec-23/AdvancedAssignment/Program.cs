@@ -1,0 +1,99 @@
+﻿using AdvancedAssignment;
+using System.Linq;
+
+class Program
+{
+    public static void Main(string[] args)
+    {
+        List<Product> products = new List<Product>()
+        {
+            new Product(101,"Laptop","Electronics",55000,10),
+            new Product(102,"Mouse","Accessories",800,20),
+            new Product(103,"Keyboard","Accessories",1500,15),
+            new Product(104,"Monitor","Electronics",12000,5),
+            new Product(105,"Webcam","Accessories",3000,3),
+            new Product(106,"Tablet","Electronics",25000,8)
+        };
+
+
+        // Products priced above 5000
+        Console.WriteLine("Products above 5000:");
+
+        var expensive = products.Where(p => p.Price > 5000);
+
+        foreach(Product p in expensive)
+        {
+            p.DisplayDetails();
+        }
+
+
+        // Display product names
+        Console.WriteLine("Product names:");
+
+        var names = products.Select(p => p.Name);
+
+        foreach(string name in names)
+        {
+            Console.WriteLine(name);
+        }
+
+
+        // Sort by price in descending order
+        Console.WriteLine("Descending order:");
+
+        var sorted = products.OrderByDescending(p => p.Price);
+
+        foreach(Product p in sorted)
+        {
+            p.DisplayDetails();
+        }
+
+
+        // Three most expensive products
+        Console.WriteLine("Top 3 expensive products:");
+
+        var top = products.OrderByDescending(p => p.Price).Take(3);
+
+        foreach(Product p in top)
+        {
+            p.DisplayDetails();
+        }
+
+
+        // Group by category
+        var grouped = products.GroupBy(p => p.Category);
+
+        foreach(var group in grouped)
+        {
+            Console.WriteLine("Category: " + group.Key);
+
+            foreach(Product p in group)
+            {
+                p.DisplayDetails();
+            }
+        }
+
+
+        // Average product price
+        double average = products.Average(p => p.Price);
+
+        Console.WriteLine("Average price: " + average);
+
+
+        // Total inventory value
+        int total = products.Sum(p => p.Price * p.Quantity);
+
+        Console.WriteLine("Total inventory value: " + total);
+
+
+        // Products with quantity below 5
+        Console.WriteLine("Low stock products:");
+
+        var lowStock = products.Where(p => p.Quantity < 5);
+
+        foreach(Product p in lowStock)
+        {
+            p.DisplayDetails();
+        }
+    }
+}

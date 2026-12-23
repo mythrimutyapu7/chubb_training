@@ -36,16 +36,25 @@ class Program
             new Department { DepartmentId = 4, DepartmentName = "Marketing" }
         };
 
-        var result = employees.Join(
-            departments,
-            e => e.DepartmentId,
-            d => d.DepartmentId,
-            (e, d) => new
-            {
-                e.Name,
-                d.DepartmentName
-            }
-        );
+        // var result = employees.Join(
+        //     departments,
+        //     e => e.DepartmentId,
+        //     d => d.DepartmentId,
+        //     (e, d) => new
+        //     {
+        //         e.Name,
+        //         d.DepartmentName
+        //     }
+        // );
+
+        var result = from e in employees
+             join d in departments
+             on e.DepartmentId equals d.DepartmentId
+             select new
+             {
+                 e.Name,
+                 d.DepartmentName
+             };
 
         foreach (var item in result)
         {

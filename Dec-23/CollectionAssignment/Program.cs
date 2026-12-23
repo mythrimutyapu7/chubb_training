@@ -471,55 +471,86 @@ using CollectionAssignment;
 
 
 
+// using System;
+
+// class OrderService
+// {
+//     public delegate void OrderHandler(string orderId);
+
+//     public event OrderHandler? OrderPlaced;
+
+//     public void PlaceOrder(string orderId)
+//     {
+//         Console.WriteLine("Order placed: " + orderId);
+
+//         OrderPlaced?.Invoke(orderId);
+//     }
+// }
+
+// class Program
+// {
+//     public static void SendEmail(string orderId)
+//     {
+//         Console.WriteLine("Email sent for: " + orderId);
+//     }
+
+//     public static void SendSMS(string orderId)
+//     {
+//         Console.WriteLine("SMS sent for: " + orderId);
+//     }
+
+//     public static void NotifyWarehouse(string orderId)
+//     {
+//         Console.WriteLine("Warehouse notified: " + orderId);
+//     }
+
+//     public static void Main(string[] args)
+//     {
+//         OrderService service = new OrderService();
+
+//         // Subscribe to the event
+//         service.OrderPlaced += SendEmail;
+//         service.OrderPlaced += SendSMS;
+//         service.OrderPlaced += NotifyWarehouse;
+
+//         service.PlaceOrder("ORD101");
+
+//         // Unsubscribe from the event
+//         service.OrderPlaced -= SendSMS;
+
+//         Console.WriteLine();
+
+//         service.PlaceOrder("ORD102");
+//     }
+// }
+
+
+
+
+
+
+
+
+
+
 using System;
-
-class OrderService
-{
-    public delegate void OrderHandler(string orderId);
-
-    public event OrderHandler? OrderPlaced;
-
-    public void PlaceOrder(string orderId)
-    {
-        Console.WriteLine("Order placed: " + orderId);
-
-        OrderPlaced?.Invoke(orderId);
-    }
-}
 
 class Program
 {
-    public static void SendEmail(string orderId)
-    {
-        Console.WriteLine("Email sent for: " + orderId);
-    }
-
-    public static void SendSMS(string orderId)
-    {
-        Console.WriteLine("SMS sent for: " + orderId);
-    }
-
-    public static void NotifyWarehouse(string orderId)
-    {
-        Console.WriteLine("Warehouse notified: " + orderId);
-    }
+    public delegate int Operation(int a, int b);
 
     public static void Main(string[] args)
     {
-        OrderService service = new OrderService();
+        Operation add = (a, b) => a + b; // Lambda Expression
 
-        // Subscribe to the event
-        service.OrderPlaced += SendEmail;
-        service.OrderPlaced += SendSMS;
-        service.OrderPlaced += NotifyWarehouse;
+        Operation subtract = (a, b) => a - b;
 
-        service.PlaceOrder("ORD101");
+        Operation multiply = (a, b) => a * b;
 
-        // Unsubscribe from the event
-        service.OrderPlaced -= SendSMS;
+        Console.WriteLine("Addition: " + add(20, 10));
 
-        Console.WriteLine();
+        Console.WriteLine("Subtraction: " + subtract(20, 10));
 
-        service.PlaceOrder("ORD102");
+        Console.WriteLine("Multiplication: " + multiply(20, 10));
     }
 }

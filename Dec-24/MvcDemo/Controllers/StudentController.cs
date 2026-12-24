@@ -24,6 +24,9 @@ namespace MvcDemo.Controllers
             // ViewData["Course"]="CSE";
             // ViewData["Marks"]=90;
 
+
+
+
             List<string> students=new List<string>()
             {
                 "Rahul",
@@ -31,7 +34,17 @@ namespace MvcDemo.Controllers
                 "Rahul",
                 "Priya"
             };
-            ViewData["Students"]=students;
+            ViewBag.Students=students;
+            // ViewData["Students"]=students;
+
+
+
+
+
+            // ViewBag.Name="Mythri";
+            // ViewBag.Age=19;
+            // ViewBag.Course="CSE";
+            // ViewBag.Marks=90;
             return View();
 
 

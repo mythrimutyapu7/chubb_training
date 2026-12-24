@@ -27,14 +27,14 @@ namespace MvcDemo.Controllers
 
 
 
-            List<string> students=new List<string>()
-            {
-                "Rahul",
-                "Priya",
-                "Rahul",
-                "Priya"
-            };
-            ViewBag.Students=students;
+            // List<string> students=new List<string>()
+            // {
+            //     "Rahul",
+            //     "Priya",
+            //     "Rahul",
+            //     "Priya"
+            // };
+            // ViewBag.Students=students;
             // ViewData["Students"]=students;
 
 
@@ -45,10 +45,23 @@ namespace MvcDemo.Controllers
             // ViewBag.Age=19;
             // ViewBag.Course="CSE";
             // ViewBag.Marks=90;
-            return View();
+            // return View();
 
 
+
+
+
+            // ViewData["Name"] = "Mythri";
+            // ViewBag.Course = "C#";
+            // TempData["Message"] = "Student registered successfully";
+            // return RedirectToAction("Details");
         }
+
+    public IActionResult Details()
+        {
+            return View();
+        }
+    
         public IActionResult FirstName()
         {
             return View();

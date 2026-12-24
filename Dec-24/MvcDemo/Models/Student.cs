@@ -1,4 +1,4 @@
-namespace MvcDemo;
+namespace MvcDemo.Models;
 public class Student
 {
     public int Id { get; set; }

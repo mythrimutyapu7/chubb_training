@@ -1,4 +1,5 @@
 using Microsoft.AspNetCore.Mvc;
+using MvcDemo.Models;
 
 namespace MvcDemo.Controllers
 {
@@ -55,6 +56,18 @@ namespace MvcDemo.Controllers
             // ViewBag.Course = "C#";
             // TempData["Message"] = "Student registered successfully";
             // return RedirectToAction("Details");
+
+
+
+
+            Student student=new Student
+            {
+                Id=101,
+                Name="Mythri",
+                Course="CSE",
+                Marks=90
+            };
+            return View(student);
         }
 
     public IActionResult Details()

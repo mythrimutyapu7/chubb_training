@@ -1,42 +1,7 @@
-﻿<h1>
-    Students
-</h1>
-@* <p>Name: @ViewData["Name"]</p>
-<p>Age: @ViewData["Age"]</p>
-<p>Course: @ViewData["Course"]</p>
-<p>Marks: @ViewData["Marks"]</p> *@
+﻿@model MvcDemo.Models.Student
 
-
-
-
-
-
-
-@* @{
-    var students=ViewData["Students"] as List<string>;
-}
-@if (students != null)
-{
-    <ul>
-    @foreach(string s in students)
-    {
-        <li>@s</li>
-    }
-    </ul>
-} *@
-
-
-
-
-
-
-
-
-
-
-<ul>
-    @foreach(var s in ViewBag.Students)
-    {
-        <li>@s</li>
-    }
-</ul>
+<h1>Student Details</h1>
+<p>Id: @Model.Id</p>
+<p>Id: @Model.Name</p>
+<p>Id: @Model.Course</p>
+<p>Id: @Model.Marks</p>

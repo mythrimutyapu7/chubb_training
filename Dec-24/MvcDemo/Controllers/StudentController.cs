@@ -18,7 +18,23 @@ namespace MvcDemo.Controllers
         // }    
         public IActionResult Index()
         {
+
+            // ViewData["Name"]="Mythri";
+            // ViewData["Age"]=19;
+            // ViewData["Course"]="CSE";
+            // ViewData["Marks"]=90;
+
+            List<string> students=new List<string>()
+            {
+                "Rahul",
+                "Priya",
+                "Rahul",
+                "Priya"
+            };
+            ViewData["Students"]=students;
             return View();
+
+
         }
         public IActionResult FirstName()
         {

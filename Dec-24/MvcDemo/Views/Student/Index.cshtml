@@ -1,1 +1,20 @@
-﻿This is index page
+﻿<h1>
+    Students
+</h1>
+@* <p>Name: @ViewData["Name"]</p>
+<p>Age: @ViewData["Age"]</p>
+<p>Course: @ViewData["Course"]</p>
+<p>Marks: @ViewData["Marks"]</p> *@
+
+@{
+    var students=ViewData["Students"] as List<string>;
+}
+@if (students != null)
+{
+    <ul>
+    @foreach(string s in students)
+    {
+        <li>@s</li>
+    }
+    </ul>
+}

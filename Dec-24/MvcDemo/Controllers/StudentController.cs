@@ -4,17 +4,25 @@ namespace MvcDemo.Controllers
 {
     public class StudentController : Controller
     {
-        public string Index()
+        // public string Index()
+        // {
+        //     return "This is an index page";
+        // }
+        // public string FirstName()
+        // {
+        //     return "Mythri";
+        // }
+        // public string LastName()
+        // {
+        //     return "Mutyapu";
+        // }    
+        public IActionResult Index()
         {
-            return "This is an index page";
+            return View();
         }
-        public string FirstName()
+        public IActionResult FirstName()
         {
-            return "Mythri";
+            return View();
         }
-        public string LastName()
-        {
-            return "Mutyapu";
-        }    
     }
 }

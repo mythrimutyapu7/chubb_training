@@ -1,0 +1,18 @@
+@* <h1>Booking Confirmation</h1>
+
+<p>Message: @TempData["Message"]</p>
+
+<p>Hotel Name: @ViewData["HotelName"]</p>
+
+<p>Room Type: @ViewBag.RoomType</p> *@
+
+
+
+
+<h1>Booking Confirmation</h1>
+
+<p>Message: @TempData.Peek("Message")</p>
+
+<p>Hotel Name: @ViewData["HotelName"]</p>
+
+<p>Room Type: @ViewBag.RoomType</p>

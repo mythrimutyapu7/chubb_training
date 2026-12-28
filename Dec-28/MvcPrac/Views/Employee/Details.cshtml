@@ -1,0 +1,16 @@
+@model MvcPrac.Models.Employee
+
+<h1>Employee Registration Successful</h1>
+
+<hr />
+
+<p>Employee ID: @Model.Id</p>
+<p>Name: @Model.Name</p>
+<p>Email: @Model.Email</p>
+<p>Department: @Model.Department</p>
+<p>Experience: @Model.Experience years</p>
+<p>Salary: ₹@Model.Salary</p>
+
+<a asp-controller="Employee" asp-action="Register">
+    Register Another Employee
+</a>

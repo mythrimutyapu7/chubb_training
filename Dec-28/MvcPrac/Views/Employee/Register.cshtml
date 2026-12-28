@@ -1,0 +1,61 @@
+@model MvcPrac.Models.Employee
+
+<h1>Employee Registration</h1>
+
+<form asp-controller="Employee" asp-action="Register" method="post">
+
+    <div>
+        <label asp-for="Id"></label>
+        <input asp-for="Id" />
+        <span asp-validation-for="Id" class="text-danger"></span>
+    </div>
+    <br />
+
+    <div>
+        <label asp-for="Name"></label>
+        <input asp-for="Name" />
+        <span asp-validation-for="Name" class="text-danger"></span>
+    </div>
+    <br />
+
+    <div>
+        <label asp-for="Email"></label>
+        <input asp-for="Email" />
+        <span asp-validation-for="Email" class="text-danger"></span>
+    </div>
+    <br />
+
+    <div>
+        <label asp-for="Department"></label>
+        <select asp-for="Department">
+            <option value="">Select Department</option>
+            <option value="IT">IT</option>
+            <option value="HR">HR</option>
+            <option value="Finance">Finance</option>
+            <option value="Marketing">Marketing</option>
+        </select>
+        <span asp-validation-for="Department" class="text-danger"></span>
+    </div>
+    <br />
+
+    <div>
+        <label asp-for="Experience"></label>
+        <input asp-for="Experience" />
+        <span asp-validation-for="Experience" class="text-danger"></span>
+    </div>
+    <br />
+
+    <div>
+        <label asp-for="Salary"></label>
+        <input asp-for="Salary" />
+        <span asp-validation-for="Salary" class="text-danger"></span>
+    </div>
+    <br />
+
+    <button type="submit">Register</button>
+
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

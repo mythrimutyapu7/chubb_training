@@ -1,0 +1,31 @@
+<h2>Employee Details</h2>
+
+@if (error()) {
+  <p>{{ error() }}</p>
+} @else {
+  <table>
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Department</th>
+        <th>Salary</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      @for (emp of employees(); track emp.id) {
+        <tr>
+          <td>{{ emp.id }}</td>
+          <td>{{ emp.name }}</td>
+          <td>{{ emp.department }}</td>
+          <td>{{ emp.salary }}</td>
+        </tr>
+      } @empty {
+        <tr>
+          <td colspan="4">No employees found</td>
+        </tr>
+      }
+    </tbody>
+  </table>
+}

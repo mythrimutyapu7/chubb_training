@@ -1,9 +1,69 @@
-﻿using System;
+﻿// using System;
+// using System.Data;
+// using Microsoft.Data.SqlClient;
+
+// class Program
+// {
+//     public static void Main(string[] args)
+//     {
+//         string connectionString =
+//             "Server=localhost;Database=TrainingDB;Trusted_Connection=True;TrustServerCertificate=True;";
+
+//         Console.Write("Enter product name: ");
+
+//         string name = Console.ReadLine()!;
+
+//         using SqlConnection connection =
+//             new SqlConnection(connectionString);
+
+//         connection.Open();
+
+//         string query =
+//             "SELECT * FROM Products WHERE Name = @Name";
+
+//         using SqlCommand command =
+//             new SqlCommand(query, connection);
+
+//         command.Parameters.Add("@Name", SqlDbType.NVarChar, 100).Value = name;
+
+//         using SqlDataReader reader =
+//             command.ExecuteReader();
+
+//         if (!reader.HasRows)
+//         {
+//             Console.WriteLine("No products found");
+//         }
+
+//         while (reader.Read())
+//         {
+//             Console.WriteLine(
+//                 $"{reader["Name"]} - {reader["Price"]}"
+//             );
+//         }
+//     }
+// }
+
+
+
+
+
+
+using System;
+using System.Threading.Tasks;
+using Dapper;
 using Microsoft.Data.SqlClient;
+
+class Product
+{
+    public int Id { get; set; }
+    public string Name { get; set; } = "";
+    public int Price { get; set; }
+    public int Quantity { get; set; }
+}
 
 class Program
 {
-    public static void Main(string[] args)
+    public static async Task Main(string[] args)
     {
         string connectionString =
             "Server=localhost;Database=TrainingDB;Trusted_Connection=True;TrustServerCertificate=True;";
@@ -11,26 +71,34 @@ class Program
         using SqlConnection connection =
             new SqlConnection(connectionString);
 
-        connection.Open();
+        await connection.OpenAsync();
 
-        string query = "SELECT Id, Name, Price, Quantity FROM Products";
+        Console.WriteLine("Connected successfully");
 
-        using SqlCommand command =
-            new SqlCommand(query, connection);
+        // Insert asynchronously
 
-        using SqlDataReader reader = command.ExecuteReader(); // for insert, update, delete -- ExecureNonQuery()
+        int rows = await connection.ExecuteAsync(
+            "INSERT INTO Products (Name, Price, Quantity) VALUES (@Name, @Price, @Quantity)",
+            new
+            {
+                Name = "USB Cable",
+                Price = 500,
+                Quantity = 10
+            });
 
-        while (reader.Read())
+        Console.WriteLine("Rows inserted: " + rows);
+
+        // Read asynchronously
+
+        var products = await connection.QueryAsync<Product>(
+            "SELECT * FROM Products ORDER BY Id");
+
+        foreach (var product in products)
         {
-            int id = reader.GetInt32(0);
-
-            string name = reader.GetString(1);
-
-            int price = reader.GetInt32(2);
-
-            int quantity = reader.GetInt32(3);
-
-            Console.WriteLine($"{id} - {name} - {price} - {quantity}");
+            Console.WriteLine(
+                $"{product.Id} - {product.Name} - {product.Price}");
         }
+
+        Console.WriteLine("Execution completed");
     }
 }

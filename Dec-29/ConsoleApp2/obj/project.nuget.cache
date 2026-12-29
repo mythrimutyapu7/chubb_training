@@ -1,9 +1,10 @@
 {
   "version": 2,
-  "dgSpecHash": "pRd7+pnxZ6s=",
+  "dgSpecHash": "gsP6/v7wS6U=",
   "success": true,
   "projectFilePath": "/Users/mythrimutyapu/Documents/chubb_training/Dec-29/ConsoleApp2/ConsoleApp2.csproj",
   "expectedPackageFiles": [
+    "/Users/mythrimutyapu/.nuget/packages/dapper/2.1.100/dapper.2.1.100.nupkg.sha512",
     "/Users/mythrimutyapu/.nuget/packages/microsoft.bcl.cryptography/11.0.0-rc.3.26522.148/microsoft.bcl.cryptography.11.0.0-rc.3.26522.148.nupkg.sha512",
     "/Users/mythrimutyapu/.nuget/packages/microsoft.data.sqlclient/8.0.0/microsoft.data.sqlclient.8.0.0.nupkg.sha512",
     "/Users/mythrimutyapu/.nuget/packages/microsoft.data.sqlclient.extensions.abstractions/8.0.0/microsoft.data.sqlclient.extensions.abstractions.8.0.0.nupkg.sha512",

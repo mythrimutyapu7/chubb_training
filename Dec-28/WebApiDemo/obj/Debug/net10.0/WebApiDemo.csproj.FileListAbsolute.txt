@@ -337,3 +337,5 @@
 /Users/mythrimutyapu/Documents/chubb_training/Dec-28/WebApiDemo/obj/Debug/net10.0/WebApiDemo.pdb
 /Users/mythrimutyapu/Documents/chubb_training/Dec-28/WebApiDemo/obj/Debug/net10.0/WebApiDemo.genruntimeconfig.cache
 /Users/mythrimutyapu/Documents/chubb_training/Dec-28/WebApiDemo/obj/Debug/net10.0/ref/WebApiDemo.dll
+/Users/mythrimutyapu/Documents/chubb_training/Dec-28/WebApiDemo/bin/Debug/net10.0/Castle.Core.dll
+/Users/mythrimutyapu/Documents/chubb_training/Dec-28/WebApiDemo/bin/Debug/net10.0/Microsoft.EntityFrameworkCore.Proxies.dll

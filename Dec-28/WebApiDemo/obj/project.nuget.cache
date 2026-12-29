@@ -1,11 +1,12 @@
 {
   "version": 2,
-  "dgSpecHash": "yNxXmtaacSQ=",
+  "dgSpecHash": "dNZFxHQPOd4=",
   "success": true,
   "projectFilePath": "/Users/mythrimutyapu/Documents/chubb_training/Dec-28/WebApiDemo/WebApiDemo.csproj",
   "expectedPackageFiles": [
     "/Users/mythrimutyapu/.nuget/packages/azure.core/1.47.1/azure.core.1.47.1.nupkg.sha512",
     "/Users/mythrimutyapu/.nuget/packages/azure.identity/1.14.2/azure.identity.1.14.2.nupkg.sha512",
+    "/Users/mythrimutyapu/.nuget/packages/castle.core/5.2.1/castle.core.5.2.1.nupkg.sha512",
     "/Users/mythrimutyapu/.nuget/packages/humanizer/2.14.1/humanizer.2.14.1.nupkg.sha512",
     "/Users/mythrimutyapu/.nuget/packages/humanizer.core/2.14.1/humanizer.core.2.14.1.nupkg.sha512",
     "/Users/mythrimutyapu/.nuget/packages/humanizer.core.af/2.14.1/humanizer.core.af.2.14.1.nupkg.sha512",
@@ -84,6 +85,7 @@
     "/Users/mythrimutyapu/.nuget/packages/microsoft.entityframeworkcore.abstractions/10.0.0/microsoft.entityframeworkcore.abstractions.10.0.0.nupkg.sha512",
     "/Users/mythrimutyapu/.nuget/packages/microsoft.entityframeworkcore.analyzers/10.0.0/microsoft.entityframeworkcore.analyzers.10.0.0.nupkg.sha512",
     "/Users/mythrimutyapu/.nuget/packages/microsoft.entityframeworkcore.design/10.0.0/microsoft.entityframeworkcore.design.10.0.0.nupkg.sha512",
+    "/Users/mythrimutyapu/.nuget/packages/microsoft.entityframeworkcore.proxies/10.0.0/microsoft.entityframeworkcore.proxies.10.0.0.nupkg.sha512",
     "/Users/mythrimutyapu/.nuget/packages/microsoft.entityframeworkcore.relational/10.0.0/microsoft.entityframeworkcore.relational.10.0.0.nupkg.sha512",
     "/Users/mythrimutyapu/.nuget/packages/microsoft.entityframeworkcore.sqlserver/10.0.0/microsoft.entityframeworkcore.sqlserver.10.0.0.nupkg.sha512",
     "/Users/mythrimutyapu/.nuget/packages/microsoft.entityframeworkcore.tools/10.0.0/microsoft.entityframeworkcore.tools.10.0.0.nupkg.sha512",

@@ -100,6 +100,46 @@ namespace WebApiDemo.Controllers
             return NoContent();
         }
 
+[HttpGet("lazy/{id}")]
+
+[HttpGet("eager/{id}")]
+public async Task<IActionResult> EagerLoading(int id)
+{
+    var student = await _context.Students
+        .Include(s => s.Course)
+        .FirstOrDefaultAsync(s => s.ID == id);
+
+    if (student == null)
+        return NotFound();
+
+    return Ok(new
+    {
+        student.ID,
+        student.FirstName,
+        CourseName = student.Course?.CourseName
+    });
+}
+public async Task<IActionResult> LazyLoading(int id)
+{
+    var student = await _context.Students
+        .FirstOrDefaultAsync(s => s.ID == id);
+
+    if (student == null)
+        return NotFound();
+
+    Console.WriteLine("Student loaded");
+
+    Console.WriteLine("Accessing Course now...");
+
+    var courseName = student.Course?.CourseName;
+
+    return Ok(new
+    {
+        student.ID,
+        student.FirstName,
+        CourseName = courseName
+    });
+}
         private bool StudentExists(int id)
         {
             return _context.Students.Any(e => e.ID == id);

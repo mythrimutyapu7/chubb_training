@@ -1,0 +1,21 @@
+.details {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 40px;
+  background: white;
+  padding: 30px;
+  margin-top: 24px;
+  border-radius: 12px;
+}
+
+.details img {
+  width: 320px;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+.details div {
+  flex: 1;
+  min-width: 200px;
+}

@@ -1,0 +1,51 @@
+<h1>All Products</h1>
+
+@if (error()) {
+  <p class="error">{{ error() }}</p>
+}
+
+@if (loading()) {
+  <p>Loading products...</p>
+} @else {
+  <div class="product-grid">
+
+    @for (p of products(); track p.id) {
+
+      <div class="product-card">
+
+        <img [src]="p.thumbnail" [alt]="p.title">
+
+        <h3>{{ p.title }}</h3>
+
+        <p class="category">{{ p.category }}</p>
+
+        <h3>${{ p.price }}</h3>
+
+        <p>Stock: {{ p.stock }}</p>
+
+        <div class="actions">
+
+          <button [routerLink]="['/products', p.id]">
+            Details
+          </button>
+
+          <button class="edit"
+            [routerLink]="['/products/edit', p.id]">
+            Edit
+          </button>
+
+          <button class="delete"
+            (click)="deleteProduct(p.id)">
+            Delete
+          </button>
+
+        </div>
+
+      </div>
+
+    } @empty {
+      <p>No products available.</p>
+    }
+
+  </div>
+}

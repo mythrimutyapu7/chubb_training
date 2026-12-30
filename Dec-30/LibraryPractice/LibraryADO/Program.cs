@@ -95,3 +95,21 @@ using (SqlConnection connection = new SqlConnection(connectionString))
     Console.WriteLine($"\nInserted rows: {rows}");
     Console.WriteLine($"New Book ID: {newBookId}");
 }
+
+using (SqlConnection connection = new SqlConnection(connectionString))
+{
+    connection.Open();
+
+    string query = @"UPDATE Books
+                     SET AvailableCopies = @Copies
+                     WHERE Id = @Id";
+
+    using SqlCommand command = new SqlCommand(query, connection);
+
+    command.Parameters.AddWithValue("@Copies", 7);
+    command.Parameters.AddWithValue("@Id", newBookId);
+
+    int rows = command.ExecuteNonQuery();
+
+    Console.WriteLine($"\nUpdated rows: {rows}");
+}

@@ -196,3 +196,22 @@ void BorrowBook(int bookId, string loanCode, string borrower)
         Console.WriteLine($"Reason: {ex.Message}");
     }
 }
+void CheckStock(int bookId)
+{
+    using SqlConnection connection =
+        new SqlConnection(connectionString);
+
+    connection.Open();
+
+    string query = @"SELECT AvailableCopies
+                     FROM Books WHERE Id = @Id";
+
+    using SqlCommand command =
+        new SqlCommand(query, connection);
+
+    command.Parameters.AddWithValue("@Id", bookId);
+
+    object? result = command.ExecuteScalar();
+
+    Console.WriteLine($"Available Copies: {result}");
+}

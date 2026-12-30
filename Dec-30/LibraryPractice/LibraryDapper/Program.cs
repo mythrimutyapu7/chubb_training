@@ -6,7 +6,7 @@ string connectionString =
     "Server=localhost,1433;" +
     "Database=LibraryPracticeDB;" +
     "User Id=sa;" +
-    "Password=YOUR_PASSWORD;" +
+    "Password=" +
     "TrustServerCertificate=True;";
 
 using (SqlConnection connection = new SqlConnection(connectionString))

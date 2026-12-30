@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("JwtDemo")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+250299b48be60a730b7ba8938548bb4ee8f0a237")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c48a886b7b515be1450c6bf09daf41d4ffe2a6d2")]
 [assembly: System.Reflection.AssemblyProductAttribute("JwtDemo")]
 [assembly: System.Reflection.AssemblyTitleAttribute("JwtDemo")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

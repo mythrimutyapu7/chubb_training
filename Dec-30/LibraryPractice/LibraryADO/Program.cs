@@ -113,3 +113,29 @@ using (SqlConnection connection = new SqlConnection(connectionString))
 
     Console.WriteLine($"\nUpdated rows: {rows}");
 }
+using (SqlConnection connection = new SqlConnection(connectionString))
+{
+    connection.Open();
+
+    string query = "DELETE FROM Books WHERE Id = @Id";
+
+    using SqlCommand command = new SqlCommand(query, connection);
+
+    command.Parameters.AddWithValue("@Id", newBookId);
+
+    int rows = command.ExecuteNonQuery();
+
+    Console.WriteLine($"Deleted rows: {rows}");
+}
+using (SqlConnection connection = new SqlConnection(connectionString))
+{
+    connection.Open();
+
+    string query = "SELECT COUNT(*) FROM Books";
+
+    using SqlCommand command = new SqlCommand(query, connection);
+
+    int totalBooks = (int)command.ExecuteScalar()!;
+
+    Console.WriteLine($"\nTotal Books: {totalBooks}");
+}

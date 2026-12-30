@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LibraryDapper")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+183a2a5a88c4ad70220a8d7c5e8b5d64deff1b26")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+eb885d1172cc54cd7194e6863eb1f61972da0680")]
 [assembly: System.Reflection.AssemblyProductAttribute("LibraryDapper")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LibraryDapper")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

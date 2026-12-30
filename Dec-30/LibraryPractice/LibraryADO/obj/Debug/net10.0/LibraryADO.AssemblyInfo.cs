@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LibraryADO")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+09910b03c49b716c9671a8aee4952dbe188eafa3")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+669d46285eaea12fd9b4b91f3bd47203f0640184")]
 [assembly: System.Reflection.AssemblyProductAttribute("LibraryADO")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LibraryADO")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -215,3 +215,13 @@ void CheckStock(int bookId)
 
     Console.WriteLine($"Available Copies: {result}");
 }
+Console.WriteLine("\nBefore Borrowing:");
+CheckStock(1);
+
+Console.WriteLine("\nFirst Borrowing Attempt:");
+BorrowBook(1, "L003", "Anil");
+CheckStock(1);
+
+Console.WriteLine("\nSecond Borrowing Attempt:");
+BorrowBook(1, "L003", "Anil");
+CheckStock(1);
